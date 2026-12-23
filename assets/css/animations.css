@@ -15,15 +15,12 @@ html.js [data-reveal].is-visible { opacity: 1; filter: blur(0); transform: trans
 .reveal-mask { overflow: hidden; }
 .reveal-mask > * { will-change: transform; }
 
-.page-transition {
-  position: fixed;
-  inset: 0;
-  z-index: var(--z-overlay);
-  background: var(--color-text);
-  transform: scaleY(0);
-  transform-origin: bottom;
-  pointer-events: none;
+/* Soft cross-fade between pages, run by the browser. Where unsupported, links just open normally. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
 }
+::view-transition { background: var(--color-bg); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 400ms; animation-timing-function: ease-in-out; }
 
 .hero-title .word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-right: 0.15em; margin-right: -0.15em; }
 .hero-title .word-inner { display: inline-block; }

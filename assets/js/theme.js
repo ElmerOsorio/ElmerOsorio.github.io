@@ -20,8 +20,20 @@ function systemPrefersDark() {
   return window.matchMedia('(prefers-color-scheme: dark)').matches;
 }
 
+/** Keeps the browser's own bars (status bar, URL bar) on the page background color. */
+function syncBrowserBars() {
+  let meta = document.querySelector('meta[name="theme-color"]');
+  if (!meta) {
+    meta = document.createElement('meta');
+    meta.name = 'theme-color';
+    document.head.append(meta);
+  }
+  meta.content = getComputedStyle(document.documentElement).getPropertyValue('--color-bg').trim();
+}
+
 function applyTheme(theme, toggle) {
   document.documentElement.dataset.theme = theme;
+  syncBrowserBars();
   if (!toggle) return;
   const isDark = theme === 'dark';
   toggle.setAttribute('aria-pressed', String(isDark));
@@ -35,13 +47,11 @@ function applyTheme(theme, toggle) {
  * the initial theme on its own.
  */
 export function initTheme() {
-  const toggle = document.querySelector('[data-theme-toggle]');
-  if (!toggle) return;
-
+  const toggle = document.querySelector('[data-theme-toggle]'); // case pages follow the theme without a toggle
   const current = document.documentElement.dataset.theme || (systemPrefersDark() ? 'dark' : 'light');
   applyTheme(current, toggle);
 
-  toggle.addEventListener('click', () => {
+  toggle?.addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     setStoredTheme(next);
     applyTheme(next, toggle);

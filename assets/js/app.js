@@ -5,7 +5,6 @@ import { initHero } from './hero.js';
 import { initCursor } from './cursor.js';
 import { initPortfolio } from './portfolio.js';
 import { initParallax } from './parallax.js';
-import { initTransitions } from './transitions.js';
 import { initI18n } from './i18n.js';
 import { initDownloads } from './downloads.js';
 import { initTheme } from './theme.js';
@@ -29,7 +28,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initCursor();
   initPortfolio();
   initParallax();
-  initTransitions();
   initDownloads();
   initMagnetic();
   initCounters();

@@ -2,6 +2,15 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('portfolio-theme');
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (error) { /* localStorage unavailable: CSS media query still applies a sensible default */ }
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Rediseño de la ficha de producto de un ecommerce con el design system ROMBO: precio, cuotas, entrega y protección a primera vista, en desktop y móvil.">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
@@ -36,7 +45,6 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Ir al contenido</a>
-  <div class="page-transition" data-page-transition aria-hidden="true"></div>
   <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
   <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
 

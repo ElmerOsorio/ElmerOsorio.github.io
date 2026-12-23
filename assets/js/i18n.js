@@ -111,7 +111,7 @@ const DICTIONARY = {
     'projects.card4.desc': "Designing an internal panel that merges sales, behavior and search into one view, read differently depending on who's using it.",
     'projects.card4.meta': 'UX Lead<br>2025–2026',
     'projects.placeholder': 'Under construction',
-    'metrics.label1': 'Faster load time on an ecommerce home page, from 4.4 s to 1 s.',
+    'metrics.label1': 'Less load time on an ecommerce home page, from 4.4 s to 1 s.',
     'metrics.label2': 'Time to build a sales, behavior and search report, now with MARI.',
     'metrics.label3': 'Countries where the products I designed are used: El Salvador, Guatemala, Costa Rica and Nicaragua.',
     'contact.label': 'Contact',

@@ -30,8 +30,8 @@ Cada proyecto tiene su propia carpeta de imágenes en `assets/images/<slug>/` (m
 ## Crear un proyecto
 
 1. Duplica `projects/project-template.html`.
-2. Renómbralo con el slug del proyecto, por ejemplo `projects/siman.html`.
-3. Crea su carpeta de imágenes: `assets/images/siman/`.
+2. Renómbralo con el slug del proyecto, por ejemplo `projects/mi-proyecto.html`.
+3. Crea su carpeta de imágenes: `assets/images/mi-proyecto/`.
 4. Cambia textos, metadata e imágenes.
 5. Actualiza el enlace correspondiente en `index.html` (y el link "Siguiente proyecto" del caso anterior, si aplica).
 

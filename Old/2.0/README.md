@@ -23,7 +23,7 @@ En el hero, conserva las clases `hero-layer hero-layer--main` y sustituye única
 ## Crear un proyecto
 
 1. Duplica `projects/project-template.html`.
-2. Renómbralo, por ejemplo `projects/siman.html`.
+2. Renómbralo, por ejemplo `projects/mi-proyecto.html`.
 3. Cambia textos, metadata e imágenes.
 4. Actualiza el enlace correspondiente en `index.html`.
 

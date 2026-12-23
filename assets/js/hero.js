@@ -19,8 +19,9 @@ export function initHero() {
     });
   }
 
+  let timeline = null;
   if (window.gsap) {
-    const timeline = window.gsap.timeline({ defaults: { ease: 'power4.out' } });
+    timeline = window.gsap.timeline({ defaults: { ease: 'power4.out' } });
     timeline
       .from('[data-header]', { yPercent: -100, duration: 0.9, clearProps: 'transform' })
       .from('[data-hero-eyebrow]', { opacity: 0, y: 18, duration: 0.65 }, '-=0.45')
@@ -40,6 +41,9 @@ export function initHero() {
 
   if (!isFinePointer()) return;
   hero.addEventListener('pointermove', (event) => {
+    // Moving the mouse during the entrance would overwrite its tween and leave
+    // the portrait stuck at opacity 0, so wait until the entrance is done.
+    if (timeline && timeline.progress() < 1) return;
     const rect = hero.getBoundingClientRect();
     const x = clamp(-1, ((event.clientX - rect.left) / rect.width - 0.5) * 2, 1);
     const y = clamp(-1, ((event.clientY - rect.top) / rect.height - 0.5) * 2, 1);

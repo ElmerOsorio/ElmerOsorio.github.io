@@ -9,6 +9,12 @@ export function initNavbar() {
   const HIDE_TOLERANCE = 6; // px of consistent movement before flipping direction, absorbs scroll jitter
   let lastY = window.scrollY;
   let suppressHide = false;
+  // Hide only once the visitor scrolls: the browser restoring the scroll
+  // position on back/forward also fires scroll events and must not count.
+  let hasInteracted = false;
+  ['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach((type) => {
+    window.addEventListener(type, () => { hasInteracted = true; }, { passive: true, once: true });
+  });
   const updateHeader = rafThrottle(() => {
     const currentY = window.scrollY;
     header.classList.toggle('is-scrolled', currentY > 24);
@@ -19,7 +25,7 @@ export function initNavbar() {
       progress.style.transform = `scaleX(${ratio})`;
     }
 
-    if (suppressHide) {
+    if (suppressHide || !hasInteracted) {
       lastY = currentY;
       return;
     }

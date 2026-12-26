@@ -12,7 +12,7 @@
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Qué datos registra este sitio con Microsoft Clarity, qué cookies usa y cómo evitarlas.">
+  <meta name="description" content="Qué datos registra este sitio con Microsoft Clarity, qué cookies usa y cómo evitarlas." data-i18n="privacy.description" data-i18n-attr="content">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="canonical" href="https://elmerosorio.github.io/privacidad.html">
   <title>Privacidad — Elmer Osorio</title>
@@ -37,20 +37,17 @@
   <link rel="stylesheet" href="assets/css/animations.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/split-type" defer></script>
   <script type="module" src="assets/js/app.js"></script>
 </head>
 <body data-no-privacy-notice>
-  <a class="skip-link" href="#main-content">Ir al contenido</a>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Ir al contenido</a>
   <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
   <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
 
   <header class="site-header is-scrolled" data-header>
-    <nav class="nav-shell container" aria-label="Navegación principal">
-      <a class="brand" href="index.html" aria-label="Ir al inicio">
+    <nav class="nav-shell container" aria-label="Navegación principal" data-i18n="a11y.nav" data-i18n-attr="aria-label">
+      <a class="brand" href="index.html" aria-label="Ir al inicio" data-i18n="case.home" data-i18n-attr="aria-label">
         <svg class="brand-logo" viewBox="0 0 130 62" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M63.1 17.82V22.71H69.08V23.45H63.1V28.64H70.03V29.36H62.41V17.1H69.82V17.82H63.1Z"/>
           <path d="M80.39 28.65V29.37H74.59V17.1H75.28V28.64H80.39V28.65Z"/>
@@ -69,16 +66,33 @@
         </svg>
       </a>
       <ul class="nav-links">
-        <li><a class="nav-link" href="index.html#about">Perfil</a></li>
-        <li><a class="nav-link" href="index.html#projects">Proyectos</a></li>
-        <li><a class="nav-link" href="blog/index.html">Blog</a></li>
-        <li><a class="nav-link" href="index.html#contact">Contacto</a></li>
+        <li><a class="nav-link" href="index.html#about" data-i18n="nav.profile">Perfil</a></li>
+        <li><a class="nav-link" href="index.html#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a class="nav-link" href="index.html#contact" data-i18n="nav.contact">Contacto</a></li>
       </ul>
       <div class="nav-end">
-        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-lang-toggle>
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-i18n="a11y.lang" data-i18n-attr="aria-label" data-lang-toggle>
           <button type="button" data-lang-btn="es">ES</button>
           <button type="button" data-lang-btn="en">EN</button>
         </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro" data-theme-toggle data-magnetic>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <g>
+              <line x1="12" y1="1.8" x2="12" y2="4.6"></line>
+              <line x1="12" y1="19.4" x2="12" y2="22.2"></line>
+              <line x1="1.8" y1="12" x2="4.6" y2="12"></line>
+              <line x1="19.4" y1="12" x2="22.2" y2="12"></line>
+              <line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line>
+              <line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line>
+              <line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line>
+              <line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line>
+            </g>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.6 15.1A8.7 8.7 0 1 1 8.9 3.4a7 7 0 0 0 11.7 11.7Z"></path>
+          </svg>
+        </button>
       </div>
     </nav>
   </header>
@@ -94,38 +108,38 @@
       </div>
     </header>
 
-    <section class="case-section" aria-label="Política de privacidad">
+    <section class="case-section" aria-label="Política de privacidad" data-i18n="a11y.policy" data-i18n-attr="aria-label">
       <div class="container">
         <div class="case-copy" style="max-width: 42rem; margin-inline: auto;" data-reveal>
           <div data-lang-content="es">
-            <h3>Microsoft Clarity</h3>
+            <h2>Microsoft Clarity</h2>
             <p>Uso Microsoft Clarity, una herramienta de analítica de Microsoft, para entender cómo se recorre el sitio. Clarity registra las páginas que visitas, los clics, el desplazamiento y el movimiento del cursor, y con eso genera mapas de calor y grabaciones de sesión. También recoge datos técnicos, como el tipo de dispositivo, el navegador y el país desde donde visitas.</p>
             <p>Yo no uso esa información para identificarte ni para publicidad. Microsoft la trata según su <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">declaración de privacidad</a>.</p>
-            <h3>Cookies</h3>
+            <h2>Cookies</h2>
             <p>Clarity usa cookies propias y de Microsoft para reconocer una misma visita mientras pasas de una página a otra. Si visitas desde el Espacio Económico Europeo, el Reino Unido o Suiza, Clarity no usa cookies y cada página se registra por separado.</p>
             <p>Además, el sitio guarda en tu navegador el idioma, el tema claro u oscuro y si ya cerraste el aviso de privacidad. Esos datos no salen de tu navegador.</p>
-            <h3>Cómo evitarlo</h3>
+            <h2>Cómo evitarlo</h2>
             <p>Puedes borrar o bloquear las cookies desde la configuración de tu navegador, o usar un bloqueador de rastreo. El sitio funciona igual sin ellas.</p>
-            <h3>Contacto</h3>
+            <h2>Contacto</h2>
             <p>Si tienes preguntas sobre estos datos, escríbeme a <a href="mailto:elmer.osorio.h@gmail.com">elmer.osorio.h@gmail.com</a>.</p>
           </div>
           <div data-lang-content="en" hidden>
-            <h3>Microsoft Clarity</h3>
+            <h2>Microsoft Clarity</h2>
             <p>I use Microsoft Clarity, an analytics tool by Microsoft, to understand how people move through the site. Clarity records the pages you visit, clicks, scrolling and cursor movement, and uses them to build heatmaps and session recordings. It also collects technical data such as device type, browser and the country you visit from.</p>
             <p>I don't use this information to identify you or for advertising. Microsoft handles it under its <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">privacy statement</a>.</p>
-            <h3>Cookies</h3>
+            <h2>Cookies</h2>
             <p>Clarity uses its own and Microsoft cookies to recognize the same visit as you move between pages. If you visit from the European Economic Area, the United Kingdom or Switzerland, Clarity doesn't use cookies and each page is recorded separately.</p>
             <p>The site also stores your language, light or dark theme, and whether you closed the privacy notice in your browser. That data never leaves your browser.</p>
-            <h3>How to opt out</h3>
+            <h2>How to opt out</h2>
             <p>You can delete or block cookies in your browser settings, or use a tracker blocker. The site works the same without them.</p>
-            <h3>Contact</h3>
+            <h2>Contact</h2>
             <p>If you have questions about this data, write to me at <a href="mailto:elmer.osorio.h@gmail.com">elmer.osorio.h@gmail.com</a>.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <a class="next-project" href="index.html" data-cursor-label="Inicio">
+    <a class="next-project" href="index.html" data-cursor-label="Inicio" data-i18n="case.start" data-i18n-attr="data-cursor-label">
       <div class="container">
         <span class="next-project-label"><span data-lang-content="es">Volver al</span><span data-lang-content="en" hidden>Back to</span></span>
         <h2 class="next-project-title"><span data-lang-content="es">Inicio</span><span data-lang-content="en" hidden>Home</span><span aria-hidden="true">→</span></h2>

@@ -12,6 +12,7 @@
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
   <meta name="description" content="Caso de estudio de producto digital.">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <title>Nombre del proyecto — Elmer Osorio</title>
@@ -23,21 +24,18 @@
   <link rel="stylesheet" href="../assets/css/animations.css">
   <link rel="stylesheet" href="../assets/css/responsive.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/split-type" defer></script>
   <script type="module" src="../assets/js/app.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Saltar al contenido</a>
   <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
   <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
   <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
 
   <header class="site-header is-scrolled" data-header>
-    <nav class="nav-shell container" aria-label="Navegación principal">
-      <a class="brand" href="../index.html" aria-label="Ir al inicio">
+    <nav class="nav-shell container" aria-label="Navegación principal" data-i18n="a11y.nav" data-i18n-attr="aria-label">
+      <a class="brand" href="../index.html" aria-label="Ir al inicio" data-i18n="case.home" data-i18n-attr="aria-label">
         <svg class="brand-logo" viewBox="0 0 130 62" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M63.1 17.82V22.71H69.08V23.45H63.1V28.64H70.03V29.36H62.41V17.1H69.82V17.82H63.1Z"/>
           <path d="M80.39 28.65V29.37H74.59V17.1H75.28V28.64H80.39V28.65Z"/>
@@ -56,13 +54,12 @@
         </svg>
       </a>
       <ul class="nav-links">
-        <li><a class="nav-link" href="../index.html#about">Perfil</a></li>
-        <li><a class="nav-link" href="../index.html#projects">Proyectos</a></li>
-        <li><a class="nav-link" href="../blog/index.html">Blog</a></li>
-        <li><a class="nav-link" href="../index.html#contact">Contacto</a></li>
+        <li><a class="nav-link" href="../index.html#about" data-i18n="nav.profile">Perfil</a></li>
+        <li><a class="nav-link" href="../index.html#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a class="nav-link" href="../index.html#contact" data-i18n="nav.contact">Contacto</a></li>
       </ul>
       <div class="nav-end">
-        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-lang-toggle>
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-i18n="a11y.lang" data-i18n-attr="aria-label" data-lang-toggle>
           <button type="button" data-lang-btn="es">ES</button>
           <button type="button" data-lang-btn="en">EN</button>
         </div>
@@ -97,10 +94,10 @@
           <p class="project-summary muted">Resumen de 2–3 líneas: qué problema existía, qué hiciste y por qué este caso importa.</p>
         </div>
         <dl class="project-facts" data-reveal>
-          <div><dt>Rol</dt><dd>UX Lead / Product Designer</dd></div>
-          <div><dt>Equipo</dt><dd>Producto, Tecnología, Negocio</dd></div>
-          <div><dt>Duración</dt><dd>XX semanas / meses</dd></div>
-          <div><dt>Alcance</dt><dd>Web, app, design system...</dd></div>
+          <div><dt data-i18n="case.role">Rol</dt><dd>UX Lead / Product Designer</dd></div>
+          <div><dt data-i18n="case.team">Equipo</dt><dd>Producto, Tecnología, Negocio</dd></div>
+          <div><dt data-i18n="case.duration">Duración</dt><dd>XX semanas / meses</dd></div>
+          <div><dt data-i18n="case.scope">Alcance</dt><dd>Web, app, design system...</dd></div>
         </dl>
       </div>
     </header>
@@ -111,10 +108,10 @@
 
     <section class="case-section" aria-labelledby="overview-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="overview-title" data-reveal>01. Contexto</h2>
+        <h2 class="case-heading" id="overview-title" data-reveal data-i18n="case.context">01. Contexto</h2>
         <div class="case-copy" data-reveal>
           <p>Explica la situación de negocio y de usuario. Evita iniciar con una lista de entregables; establece primero la tensión o la oportunidad.</p>
-          <h3>El reto</h3>
+          <h3 data-i18n="case.challenge">El reto</h3>
           <p>Describe el problema específico, sus consecuencias y la razón por la que requería intervención.</p>
           <ul class="case-list">
             <li>Problema o restricción principal.</li>
@@ -127,12 +124,12 @@
 
     <section class="case-section" aria-labelledby="process-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="process-title" data-reveal>02. Proceso</h2>
+        <h2 class="case-heading" id="process-title" data-reveal data-i18n="case.process">02. Proceso</h2>
         <div class="case-copy" data-reveal>
           <p>Cuenta las decisiones relevantes, no una versión genérica del Design Thinking. Explica qué descubriste, qué cambió y cómo validaste.</p>
-          <h3>Investigación y definición</h3>
+          <h3 data-i18n="case.research">Investigación y definición</h3>
           <p>Incluye datos, entrevistas, analítica, benchmarking, workshops o señales que influyeron en la dirección.</p>
-          <h3>Diseño y validación</h3>
+          <h3 data-i18n="case.validation">Diseño y validación</h3>
           <p>Explica las hipótesis, prototipos, pruebas, trade-offs y decisiones de interacción.</p>
           <div class="media-grid">
             <div class="media-frame"><div class="placeholder-media">Mapa / flujo / workshop<br>2000 × 1000</div></div>
@@ -145,7 +142,7 @@
 
     <section class="case-section" aria-labelledby="solution-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="solution-title" data-reveal>03. Solución</h2>
+        <h2 class="case-heading" id="solution-title" data-reveal data-i18n="case.solution">03. Solución</h2>
         <div class="case-copy" data-reveal>
           <p>Presenta la solución como respuesta directa a los insights. Relaciona cada decisión importante con una necesidad o restricción.</p>
           <div class="media-grid">
@@ -157,7 +154,7 @@
       </div>
     </section>
 
-    <section class="section section--tight" aria-label="Resultados">
+    <section class="section section--tight" aria-label="Resultados" data-i18n="case.results" data-i18n-attr="aria-label">
       <div class="container metrics" data-reveal>
         <div class="metric"><strong class="metric-value">+XX%</strong><span class="metric-label">Resultado principal antes y después.</span></div>
         <div class="metric"><strong class="metric-value">XX</strong><span class="metric-label">Métrica de adopción, eficiencia o satisfacción.</span></div>
@@ -167,20 +164,20 @@
 
     <section class="case-section" aria-labelledby="learning-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="learning-title" data-reveal>04. Impacto</h2>
+        <h2 class="case-heading" id="learning-title" data-reveal data-i18n="case.impact">04. Impacto</h2>
         <div class="case-copy" data-reveal>
           <p>Explica resultados, aprendizajes, limitaciones y próximos pasos. La honestidad sobre trade-offs aumenta la credibilidad del caso.</p>
-          <h3>Qué aprendimos</h3>
+          <h3 data-i18n="case.learned">Qué aprendimos</h3>
           <p>Incluye una reflexión concreta sobre usuarios, negocio, colaboración o implementación.</p>
         </div>
       </div>
     </section>
 
-    <a class="next-project" href="project-template.html" data-cursor-label="Siguiente">
-      <div class="container"><span class="next-project-label">Siguiente proyecto</span><h2 class="next-project-title"><span>Nombre del próximo caso</span><span aria-hidden="true">→</span></h2></div>
+    <a class="next-project" href="project-template.html" data-cursor-label="Siguiente" data-i18n="case.nextShort" data-i18n-attr="data-cursor-label">
+      <div class="container"><span class="next-project-label" data-i18n="case.next">Siguiente proyecto</span><h2 class="next-project-title"><span>Nombre del próximo caso</span><span aria-hidden="true">→</span></h2></div>
     </a>
   </main>
 
-  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects">Volver a proyectos</a></div></footer>
+  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects" data-i18n="case.back">Volver a proyectos</a></div></footer>
 </body>
 </html>

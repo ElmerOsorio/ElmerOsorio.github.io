@@ -35,9 +35,15 @@ Cada proyecto tiene su propia carpeta de imágenes en `assets/images/<slug>/` (m
 4. Cambia textos, metadata e imágenes.
 5. Actualiza el enlace correspondiente en `index.html` (y el link "Siguiente proyecto" del caso anterior, si aplica).
 
+## Traducir un proyecto
+
+El español vive en el HTML del caso y el inglés en `assets/js/cases/<slug>.js`. Cada texto lleva `data-i18n="case.tN"` y su traducción usa la misma clave. El `<body>` indica el caso con `data-case="<slug>"`. Los títulos comunes (Rol, Contexto, Proceso…) están en `assets/js/i18n.js`.
+
 ## Crear una entrada de blog
 
-El blog vive en `blog/` y, a diferencia de los casos de proyecto, sí es bilingüe (ES/EN) como el resto del sitio.
+El blog está oculto por ahora: no aparece en el menú y sus páginas llevan `noindex`. Al publicar el primer post, quita esa etiqueta, vuelve a poner el enlace en el menú de cada página y agrega las URL a `sitemap.xml`.
+
+El blog vive en `blog/` y es bilingüe (ES/EN) como el resto del sitio.
 
 1. Duplica `blog/post-template.html` y renómbralo con el slug del post, por ejemplo `blog/design-systems-101.html`.
 2. Actualiza `<title>`, `meta description`, `canonical` y las etiquetas `og:*`/`twitter:*` con la URL y datos reales del post.

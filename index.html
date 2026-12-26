@@ -31,6 +31,9 @@
   <meta name="twitter:description" content="Portafolio de UX Lead y Product Design Lead especializado en experiencias digitales, ecommerce y sistemas de diseño." data-i18n="meta.description" data-i18n-attr="content">
   <meta name="twitter:image" content="https://elmerosorio.github.io/assets/images/social/og-cover.jpg">
 
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Elmer Osorio","jobTitle":"UX Lead & Product Design Lead","url":"https://elmerosorio.github.io/","image":"https://elmerosorio.github.io/assets/images/retrato-elmer-3d.webp","address":{"@type":"PostalAddress","addressLocality":"San Salvador","addressCountry":"SV"},"sameAs":["https://www.linkedin.com/in/elmeraosorio/"]}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -44,7 +47,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/split-type" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
   <script type="module" src="assets/js/app.js"></script>
 </head>
 <body>
@@ -55,7 +58,7 @@
 
   <header class="site-header" data-header>
     <nav class="nav-shell container" aria-label="Navegación principal" data-i18n="a11y.nav" data-i18n-attr="aria-label">
-      <a class="brand" href="index.html" aria-label="Ir al inicio">
+      <a class="brand" href="index.html" aria-label="Ir al inicio" data-i18n="case.home" data-i18n-attr="aria-label">
         <svg class="brand-logo" viewBox="0 0 130 62" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M63.1 17.82V22.71H69.08V23.45H63.1V28.64H70.03V29.36H62.41V17.1H69.82V17.82H63.1Z"/>
           <path d="M80.39 28.65V29.37H74.59V17.1H75.28V28.64H80.39V28.65Z"/>
@@ -76,11 +79,10 @@
       <ul class="nav-links">
         <li><a class="nav-link" href="#about" data-section-link data-i18n="nav.profile">Perfil</a></li>
         <li><a class="nav-link" href="#projects" data-section-link data-i18n="nav.projects">Proyectos</a></li>
-        <li><a class="nav-link" href="blog/index.html" data-i18n="nav.blog">Blog</a></li>
         <li><a class="nav-link" href="#contact" data-section-link data-i18n="nav.contact">Contacto</a></li>
       </ul>
       <div class="nav-end">
-        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-lang-toggle>
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-i18n="a11y.lang" data-i18n-attr="aria-label" data-lang-toggle>
           <button type="button" data-lang-btn="es">ES</button>
           <button type="button" data-lang-btn="en">EN</button>
         </div>
@@ -125,11 +127,11 @@
         </div>
 
         <!-- Sustituye cada placeholder por <img src="..." alt="..."> manteniendo la clase hero-layer. -->
-        <div class="hero-visual" aria-label="Composición visual del portafolio">
-          <div class="hero-layer hero-layer--main" data-hero-layer data-depth="2" data-parallax-speed="0.12"><img src="assets/images/retrato-elmer-3d.webp" alt="Retrato ilustrado en 3D de Elmer Osorio"></div>
+        <div class="hero-visual" aria-label="Retrato" role="group" data-i18n="a11y.portrait" data-i18n-attr="aria-label">
+          <div class="hero-layer hero-layer--main" data-hero-layer data-depth="2" data-parallax-speed="0.12"><img src="assets/images/retrato-elmer-3d.webp" srcset="assets/images/retrato-elmer-3d-480.webp 480w, assets/images/retrato-elmer-3d.webp 1231w" sizes="(max-width: 64rem) 72px, 28vw" fetchpriority="high" width="1231" height="1277" alt="Retrato ilustrado en 3D de Elmer Osorio" data-i18n="a11y.photo" data-i18n-attr="alt"></div>
         </div>
       </div>
-      <a class="hero-scroll" href="#about" aria-label="Ir a la sección de perfil">Scroll</a>
+      <a class="hero-scroll" href="#about" aria-label="Ir a la sección de perfil" data-i18n="a11y.scroll" data-i18n-attr="aria-label">Scroll</a>
     </section>
 
     <section class="section" id="about" aria-labelledby="about-title">
@@ -140,7 +142,7 @@
         </div>
         <div>
           <p class="body-large muted" data-reveal data-i18n="about.body">Trabajo donde se cruzan la experiencia de usuario, el producto, el contenido y el negocio. Convierto problemas complejos en decisiones claras y en experiencias que los equipos pueden construir y medir.</p>
-          <ul class="capability-list" aria-label="Capacidades profesionales">
+          <ul class="capability-list" aria-label="Capacidades profesionales" data-i18n="a11y.skills" data-i18n-attr="aria-label">
             <li class="capability-item" data-reveal data-reveal-delay="0"><span class="capability-number">01</span><span class="capability-title" data-i18n="about.cap1.title">Product strategy & discovery</span><span class="capability-tag" data-i18n="about.cap1.tag">Dirección</span></li>
             <li class="capability-item" data-reveal data-reveal-delay="80"><span class="capability-number">02</span><span class="capability-title" data-i18n="about.cap2.title">UX research & service design</span><span class="capability-tag" data-i18n="about.cap2.tag">Insights</span></li>
             <li class="capability-item" data-reveal data-reveal-delay="160"><span class="capability-number">03</span><span class="capability-title" data-i18n="about.cap3.title">Interaction & visual design</span><span class="capability-tag" data-i18n="about.cap3.tag">Experiencia</span></li>
@@ -159,26 +161,26 @@
 
         <div class="projects-grid">
           <article class="project-card" data-project-card data-reveal>
-            <a class="project-link" href="projects/home.html" data-cursor-label="Ver caso">
-              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/home/thumbnail.webp" alt="Portada del caso Home: rediseño del home de un ecommerce"><span class="project-overlay"></span></div>
+            <a class="project-link" href="projects/home.html" data-cursor-label="Ver caso" data-i18n="case.view" data-i18n-attr="data-cursor-label">
+              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/home/thumbnail.webp" srcset="assets/images/home/thumbnail-800.webp 800w, assets/images/home/thumbnail.webp 1620w" sizes="(max-width: 64rem) 92vw, 45vw" loading="lazy" decoding="async" width="1620" height="1215" alt="Portada del caso Home: rediseño del home de un ecommerce" data-i18n="projects.card1.alt" data-i18n-attr="alt"><span class="project-overlay"></span></div>
               <div class="project-content"><div><h3 class="project-title" data-i18n="projects.card1.title">Home</h3><p class="project-description" data-i18n="projects.card1.desc">Rediseño del home de un ecommerce: buscador inteligente, carga más rápida y accesibilidad WCAG 2.2.</p></div><p class="project-meta" data-i18n="projects.card1.meta">UX Designer<br>2026</p></div>
             </a>
           </article>
           <article class="project-card" data-project-card data-reveal data-reveal-delay="100">
-            <a class="project-link" href="projects/pdp-checkout.html" data-cursor-label="Ver caso">
-              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/pdp-checkout/thumbnail-pdp.webp" alt="Portada del caso PDP: ficha de producto rediseñada en ROMBO"><span class="project-overlay"></span></div>
+            <a class="project-link" href="projects/pdp-checkout.html" data-cursor-label="Ver caso" data-i18n="case.view" data-i18n-attr="data-cursor-label">
+              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/pdp-checkout/thumbnail-pdp.webp" srcset="assets/images/pdp-checkout/thumbnail-pdp-800.webp 800w, assets/images/pdp-checkout/thumbnail-pdp.webp 1080w" sizes="(max-width: 64rem) 92vw, 45vw" loading="lazy" decoding="async" width="1080" height="810" alt="Portada del caso PDP: ficha de producto rediseñada en ROMBO" data-i18n="projects.card2.alt" data-i18n-attr="alt"><span class="project-overlay"></span></div>
               <div class="project-content"><div><h3 class="project-title" data-i18n="projects.card2.title">PDP</h3><p class="project-description" data-i18n="projects.card2.desc">Rediseño de la ficha de producto con el design system ROMBO: qué compras, cuánto pagas y cómo te llega, a primera vista.</p></div><p class="project-meta" data-i18n="projects.card2.meta">UX Lead<br>2026</p></div>
             </a>
           </article>
           <article class="project-card" data-project-card data-reveal>
-            <a class="project-link" href="projects/getbeautyfull.html" data-cursor-label="Ver caso">
-              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/getbeautyfull/thumbnail.webp" alt="Portada del caso Getbeautyfull: app de lealtad de belleza"><span class="project-overlay"></span></div>
+            <a class="project-link" href="projects/getbeautyfull.html" data-cursor-label="Ver caso" data-i18n="case.view" data-i18n-attr="data-cursor-label">
+              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/getbeautyfull/thumbnail.webp" srcset="assets/images/getbeautyfull/thumbnail-800.webp 800w, assets/images/getbeautyfull/thumbnail.webp 1620w" sizes="(max-width: 64rem) 92vw, 45vw" loading="lazy" decoding="async" width="1620" height="1215" alt="Portada del caso Getbeautyfull: app de lealtad de belleza" data-i18n="projects.card3.alt" data-i18n-attr="alt"><span class="project-overlay"></span></div>
               <div class="project-content"><div><h3 class="project-title" data-i18n="projects.card3.title">Getbeautyfull App</h3><p class="project-description" data-i18n="projects.card3.desc">Programa de lealtad de belleza diseñado de principio a fin: app para clientes y para asesores, panel de administración y landing.</p></div><p class="project-meta" data-i18n="projects.card3.meta">Product Designer<br>2023</p></div>
             </a>
           </article>
           <article class="project-card" data-project-card data-reveal data-reveal-delay="100">
-            <a class="project-link" href="projects/analitica-dashboard.html" data-cursor-label="Ver caso">
-              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/analitica-dashboard/thumbnail.webp" alt="Portada del caso MARI: panel de analítica para ecommerce"><span class="project-overlay"></span></div>
+            <a class="project-link" href="projects/analitica-dashboard.html" data-cursor-label="Ver caso" data-i18n="case.view" data-i18n-attr="data-cursor-label">
+              <div class="project-media-wrap" data-tilt-surface><img class="project-media" src="assets/images/analitica-dashboard/thumbnail.webp" srcset="assets/images/analitica-dashboard/thumbnail-800.webp 800w, assets/images/analitica-dashboard/thumbnail.webp 1200w" sizes="(max-width: 64rem) 92vw, 45vw" loading="lazy" decoding="async" width="1200" height="900" alt="Portada del caso MARI: panel de analítica para ecommerce" data-i18n="projects.card4.alt" data-i18n-attr="alt"><span class="project-overlay"></span></div>
               <div class="project-content"><div><h3 class="project-title" data-i18n="projects.card4.title">MARI</h3><p class="project-description" data-i18n="projects.card4.desc">Panel interno que reúne ventas, comportamiento y búsquedas en una sola vista, adaptada al rol de cada persona.</p></div><p class="project-meta" data-i18n="projects.card4.meta">UX Lead<br>2025–2026</p></div>
             </a>
           </article>
@@ -186,9 +188,9 @@
       </div>
     </section>
 
-    <section class="section section--tight" aria-label="Resultados destacados">
+    <section class="section section--tight" aria-label="Resultados destacados" data-i18n="a11y.results" data-i18n-attr="aria-label">
       <div class="container metrics" data-reveal>
-        <div class="metric"><strong class="metric-value">77%</strong><span class="metric-label" data-i18n="metrics.label1">Menos tiempo de carga en el home de un ecommerce, de 4.4 s a 1 s.</span></div>
+        <div class="metric"><strong class="metric-value">77%</strong><span class="metric-label" data-i18n="metrics.label1">Menos tiempo de carga en el home de un ecommerce, de 4.4&nbsp;s a 1&nbsp;s.</span></div>
         <div class="metric"><strong class="metric-value">22 h → 30 min</strong><span class="metric-label" data-i18n="metrics.label2">Lo que tomaba armar un reporte de ventas, comportamiento y búsquedas, ahora con MARI.</span></div>
         <div class="metric"><strong class="metric-value">4</strong><span class="metric-label" data-i18n="metrics.label3">Países donde se usan los productos que diseñé: El Salvador, Guatemala, Costa Rica y Nicaragua.</span></div>
       </div>

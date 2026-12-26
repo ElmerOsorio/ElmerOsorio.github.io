@@ -12,7 +12,7 @@
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Diseño de principio a fin de Getbeautyfull, el programa de lealtad de belleza de una cadena de tiendas por departamentos: app para clientes y asesores, panel de administración, landing y correos.">
+  <meta name="description" content="Diseño de principio a fin de Getbeautyfull, el programa de lealtad de belleza de una cadena de tiendas por departamentos: app para clientes y asesores, panel de administración, landing y correos." data-i18n="case.t1" data-i18n-attr="content">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="canonical" href="https://elmerosorio.github.io/projects/getbeautyfull.html">
   <title>Getbeautyfull App — Elmer Osorio</title>
@@ -37,20 +37,17 @@
   <link rel="stylesheet" href="../assets/css/animations.css">
   <link rel="stylesheet" href="../assets/css/responsive.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/split-type" defer></script>
   <script type="module" src="../assets/js/app.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Ir al contenido</a>
+<body data-case="getbeautyfull">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Ir al contenido</a>
   <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
   <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
 
   <header class="site-header is-scrolled" data-header>
-    <nav class="nav-shell container" aria-label="Navegación principal">
-      <a class="brand" href="../index.html" aria-label="Ir al inicio">
+    <nav class="nav-shell container" aria-label="Navegación principal" data-i18n="a11y.nav" data-i18n-attr="aria-label">
+      <a class="brand" href="../index.html" aria-label="Ir al inicio" data-i18n="case.home" data-i18n-attr="aria-label">
         <svg class="brand-logo" viewBox="0 0 130 62" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M63.1 17.82V22.71H69.08V23.45H63.1V28.64H70.03V29.36H62.41V17.1H69.82V17.82H63.1Z"/>
           <path d="M80.39 28.65V29.37H74.59V17.1H75.28V28.64H80.39V28.65Z"/>
@@ -69,16 +66,33 @@
         </svg>
       </a>
       <ul class="nav-links">
-        <li><a class="nav-link" href="../index.html#about">Perfil</a></li>
-        <li><a class="nav-link" href="../index.html#projects">Proyectos</a></li>
-        <li><a class="nav-link" href="../blog/index.html">Blog</a></li>
-        <li><a class="nav-link" href="../index.html#contact">Contacto</a></li>
+        <li><a class="nav-link" href="../index.html#about" data-i18n="nav.profile">Perfil</a></li>
+        <li><a class="nav-link" href="../index.html#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a class="nav-link" href="../index.html#contact" data-i18n="nav.contact">Contacto</a></li>
       </ul>
       <div class="nav-end">
-        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-lang-toggle>
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-i18n="a11y.lang" data-i18n-attr="aria-label" data-lang-toggle>
           <button type="button" data-lang-btn="es">ES</button>
           <button type="button" data-lang-btn="en">EN</button>
         </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro" data-theme-toggle data-magnetic>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <g>
+              <line x1="12" y1="1.8" x2="12" y2="4.6"></line>
+              <line x1="12" y1="19.4" x2="12" y2="22.2"></line>
+              <line x1="1.8" y1="12" x2="4.6" y2="12"></line>
+              <line x1="19.4" y1="12" x2="22.2" y2="12"></line>
+              <line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line>
+              <line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line>
+              <line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line>
+              <line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line>
+            </g>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.6 15.1A8.7 8.7 0 1 1 8.9 3.4a7 7 0 0 0 11.7 11.7Z"></path>
+          </svg>
+        </button>
       </div>
     </nav>
   </header>
@@ -87,35 +101,35 @@
     <header class="project-hero">
       <div class="container project-hero-grid">
         <div data-reveal>
-          <p class="project-kicker">Retail · Programa de lealtad · App, web y backoffice · 2023</p>
-          <h1 class="project-main-title">Getbeautyfull: un programa de lealtad de belleza, diseñado de principio a fin.</h1>
-          <p class="project-summary muted">El área de cosméticos de una cadena de tiendas por departamentos quería premiar a quienes compran productos de belleza en sus tiendas, en Xclaim y en MAC Cosmetics. Diseñé todo el ecosistema del programa: la app para clientes, la app para asesores en tienda, el panel de administración, la landing y los correos, con un sistema visual que cambia según el nivel de cada persona. La app se lanzó en 2023.</p>
+          <p class="project-kicker" data-i18n="case.t2">Retail · Programa de lealtad · App, web y backoffice · 2023</p>
+          <h1 class="project-main-title" data-i18n="case.t3">Getbeautyfull: un programa de lealtad de belleza, diseñado de principio a fin.</h1>
+          <p class="project-summary muted" data-i18n="case.t4">El área de cosméticos de una cadena de tiendas por departamentos quería premiar a quienes compran productos de belleza en sus tiendas, en Xclaim y en MAC Cosmetics. Diseñé todo el ecosistema del programa: la app para clientes, la app para asesores en tienda, el panel de administración, la landing y los correos, con un sistema visual que cambia según el nivel de cada persona. La app se lanzó en 2023.</p>
         </div>
         <dl class="project-facts" data-reveal>
-          <div><dt>Rol</dt><dd>Product Designer, único diseñador del proyecto</dd></div>
-          <div><dt>Equipo</dt><dd>Área de cosméticos de la empresa y Digital Factory by Livin (proveedor externo)</dd></div>
-          <div><dt>Duración</dt><dd>Del primer mockup al lanzamiento en 2023</dd></div>
-          <div><dt>Alcance</dt><dd>App de clientes y de asesores, panel de administración, landing, correos y design system</dd></div>
-          <div><dt>Herramientas</dt><dd>Figma, Jira</dd></div>
+          <div><dt data-i18n="case.role">Rol</dt><dd data-i18n="case.t5">Product Designer, único diseñador del proyecto</dd></div>
+          <div><dt data-i18n="case.team">Equipo</dt><dd data-i18n="case.t6">Área de cosméticos de la empresa y Digital Factory by Livin (proveedor externo)</dd></div>
+          <div><dt data-i18n="case.duration">Duración</dt><dd data-i18n="case.t7">Del primer mockup al lanzamiento en 2023</dd></div>
+          <div><dt data-i18n="case.scope">Alcance</dt><dd data-i18n="case.t8">App de clientes y de asesores, panel de administración, landing, correos y design system</dd></div>
+          <div><dt data-i18n="case.tools">Herramientas</dt><dd>Figma, Jira</dd></div>
         </dl>
       </div>
     </header>
 
     <div class="project-cover" data-reveal="scale">
-      <img class="case-image" src="../assets/images/getbeautyfull/cover.webp" alt="Ecosistema Getbeautyfull: landing, app de clientes y app de asesores" loading="lazy">
+      <img class="case-image" src="../assets/images/getbeautyfull/cover.webp" srcset="../assets/images/getbeautyfull/cover-1000.webp 1000w, ../assets/images/getbeautyfull/cover.webp 2776w" sizes="94vw" fetchpriority="high" width="2776" height="1562" alt="Ecosistema Getbeautyfull: landing, app de clientes y app de asesores" data-i18n="case.t9" data-i18n-attr="alt">
     </div>
 
     <section class="case-section" aria-labelledby="overview-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="overview-title" data-reveal>01. Contexto</h2>
+        <h2 class="case-heading" id="overview-title" data-reveal data-i18n="case.context">01. Contexto</h2>
         <div class="case-copy" data-reveal>
-          <p>Getbeautyfull es el programa de lealtad del área de cosméticos de una cadena de tiendas por departamentos. Funciona en tres cadenas (las tiendas por departamentos, Xclaim y MAC Cosmetics) y está pensado para cuatro países: El Salvador, Guatemala, Costa Rica y Nicaragua. Cada compra suma puntos, los puntos se canjean por productos y, según cuánto compra, cada persona sube de nivel: Beauty Lover, Beauty Addict o Beauty Holic. Cada nivel da más puntos por compra y acceso a premios exclusivos.</p>
-          <h3>El reto</h3>
-          <p>Un programa de lealtad tiene dos lados que dependen uno del otro. Del lado del cliente, tiene que quedar claro cuántos puntos tiene, qué puede canjear y cómo sube de nivel. Del lado de la tienda, el canje ocurre en persona y tiene que ser rápido y seguro. Y todo tenía que sentirse parte de la misma marca.</p>
+          <p data-i18n="case.t10">Getbeautyfull es el programa de lealtad del área de cosméticos de una cadena de tiendas por departamentos. Funciona en tres cadenas (las tiendas por departamentos, Xclaim y MAC Cosmetics) y está pensado para cuatro países: El Salvador, Guatemala, Costa Rica y Nicaragua. Cada compra suma puntos, los puntos se canjean por productos y, según cuánto compra, cada persona sube de nivel: Beauty Lover, Beauty Addict o Beauty Holic. Cada nivel da más puntos por compra y acceso a premios exclusivos.</p>
+          <h3 data-i18n="case.challenge">El reto</h3>
+          <p data-i18n="case.t11">Un programa de lealtad tiene dos lados que dependen uno del otro. Del lado del cliente, tiene que quedar claro cuántos puntos tiene, qué puede canjear y cómo sube de nivel. Del lado de la tienda, el canje ocurre en persona y tiene que ser rápido y seguro. Y todo tenía que sentirse parte de la misma marca.</p>
           <ul class="case-list">
-            <li>Explicar puntos, niveles y premios exclusivos sin que el programa se sienta complicado.</li>
-            <li>Canjear en tienda en pocos pasos, con la confirmación de quien es dueño de los puntos.</li>
-            <li>Un mismo sistema para tres cadenas, cuatro países y los equipos que administran el programa.</li>
+            <li data-i18n="case.t12">Explicar puntos, niveles y premios exclusivos sin que el programa se sienta complicado.</li>
+            <li data-i18n="case.t13">Canjear en tienda en pocos pasos, con la confirmación de quien es dueño de los puntos.</li>
+            <li data-i18n="case.t14">Un mismo sistema para tres cadenas, cuatro países y los equipos que administran el programa.</li>
           </ul>
         </div>
       </div>
@@ -123,17 +137,17 @@
 
     <section class="case-section" aria-labelledby="process-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="process-title" data-reveal>02. Proceso</h2>
+        <h2 class="case-heading" id="process-title" data-reveal data-i18n="case.process">02. Proceso</h2>
         <div class="case-copy" data-reveal>
-          <p>Diseñé el proyecto completo, desde los primeros mockups hasta el lanzamiento, trabajando con el equipo de cosméticos de la empresa y con Digital Factory by Livin como proveedor externo.</p>
-          <h3>Investigación y definición</h3>
-          <p>Empecé con un benchmark de programas de lealtad y lo crucé con el estilo del ecommerce de la empresa: el programa necesitaba personalidad propia, pero sin dejar de sentirse parte de la marca. De ahí salieron los patrones base (tarjeta de producto, buscador, filtros y navegación inferior) y una paleta que cambia por nivel: lila para Beauty Lover, verde azulado para Beauty Addict y gris oscuro para Beauty Holic.</p>
-          <h3>Diseño</h3>
-          <p>Organicé el trabajo por épicas e historias de usuario. Cada pantalla en Figma lleva el número de su historia en Jira, para que diseño y desarrollo hablaran siempre del mismo alcance. Las primeras versiones se fueron simplificando. En la home, los filtros por categoría bajaron debajo de los banners para dejar arriba el saludo y los puntos, y se agregó el centro de notificaciones. En transacciones, una sola lista que mezclaba movimientos y puntos por vencer se separó en dos pestañas. Además, cada flujo tiene sus estados de error y aviso (sin conexión, puntos insuficientes, producto no disponible o bajar de nivel), para que ningún caso quedara sin diseñar.</p>
+          <p data-i18n="case.t15">Diseñé el proyecto completo, desde los primeros mockups hasta el lanzamiento, trabajando con el equipo de cosméticos de la empresa y con Digital Factory by Livin como proveedor externo.</p>
+          <h3 data-i18n="case.research">Investigación y definición</h3>
+          <p data-i18n="case.t16">Empecé con un benchmark de programas de lealtad y lo crucé con el estilo del ecommerce de la empresa: el programa necesitaba personalidad propia, pero sin dejar de sentirse parte de la marca. De ahí salieron los patrones base (tarjeta de producto, buscador, filtros y navegación inferior) y una paleta que cambia por nivel: lila para Beauty Lover, verde azulado para Beauty Addict y gris oscuro para Beauty Holic.</p>
+          <h3 data-i18n="case.design">Diseño</h3>
+          <p data-i18n="case.t17">Organicé el trabajo por épicas e historias de usuario. Cada pantalla en Figma lleva el número de su historia en Jira, para que diseño y desarrollo hablaran siempre del mismo alcance. Las primeras versiones se fueron simplificando. En la home, los filtros por categoría bajaron debajo de los banners para dejar arriba el saludo y los puntos, y se agregó el centro de notificaciones. En transacciones, una sola lista que mezclaba movimientos y puntos por vencer se separó en dos pestañas. Además, cada flujo tiene sus estados de error y aviso (sin conexión, puntos insuficientes, producto no disponible o bajar de nivel), para que ningún caso quedara sin diseñar.</p>
           <div class="media-grid">
-            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/proceso-evolucion.webp" alt="Primera versión y versión final de la home y de transacciones" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/proceso-niveles.webp" alt="Perfil en los tres niveles: Beauty Lover en lila, Beauty Addict en verde azulado y Beauty Holic en gris oscuro" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/proceso-estados.webp" alt="Estados de error y aviso: sin conexión, puntos insuficientes, bajar de nivel, correo ya registrado, producto no disponible y error de QR" loading="lazy"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/proceso-evolucion.webp" loading="lazy" decoding="async" width="2768" height="1384" alt="Primera versión y versión final de la home y de transacciones" data-i18n="case.t18" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/proceso-niveles.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Perfil en los tres niveles: Beauty Lover en lila, Beauty Addict en verde azulado y Beauty Holic en gris oscuro" data-i18n="case.t19" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/proceso-estados.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Estados de error y aviso: sin conexión, puntos insuficientes, bajar de nivel, correo ya registrado, producto no disponible y error de QR" data-i18n="case.t20" data-i18n-attr="alt"></div>
           </div>
         </div>
       </div>
@@ -141,45 +155,45 @@
 
     <section class="case-section" aria-labelledby="solution-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="solution-title" data-reveal>03. Solución</h2>
+        <h2 class="case-heading" id="solution-title" data-reveal data-i18n="case.solution">03. Solución</h2>
         <div class="case-copy" data-reveal>
-          <p>En la app de clientes, la home saluda con los puntos y el nivel. El catálogo muestra en cada tarjeta si el producto se puede canjear: cuántos puntos cuesta, si faltan puntos o si es exclusivo de un nivel. La ficha del producto indica en qué tiendas está disponible, el perfil muestra cuánto falta para el siguiente nivel y las transacciones separan los movimientos de los puntos por vencer.</p>
-          <h3>Canje en tienda, confirmado por el cliente</h3>
-          <p>En la app de asesores, el canje empieza en tienda: el asesor busca al cliente por su número de documento, ve su nivel, sus puntos y los productos que puede canjear, y antes de confirmar le envía un código por correo o por mensaje de texto. Así, cada canje lo autoriza quien es dueño de los puntos.</p>
-          <p>Alrededor de las dos apps diseñé el resto del ecosistema: una landing con sucursales y términos por país, los correos con los códigos de verificación y un panel de administración para gestionar premios, tiendas, marcas, campañas y reglas de acumulación de puntos.</p>
+          <p data-i18n="case.t21">En la app de clientes, la home saluda con los puntos y el nivel. El catálogo muestra en cada tarjeta si el producto se puede canjear: cuántos puntos cuesta, si faltan puntos o si es exclusivo de un nivel. La ficha del producto indica en qué tiendas está disponible, el perfil muestra cuánto falta para el siguiente nivel y las transacciones separan los movimientos de los puntos por vencer.</p>
+          <h3 data-i18n="case.t22">Canje en tienda, confirmado por el cliente</h3>
+          <p data-i18n="case.t23">En la app de asesores, el canje empieza en tienda: el asesor busca al cliente por su número de documento, ve su nivel, sus puntos y los productos que puede canjear, y antes de confirmar le envía un código por correo o por mensaje de texto. Así, cada canje lo autoriza quien es dueño de los puntos.</p>
+          <p data-i18n="case.t24">Alrededor de las dos apps diseñé el resto del ecosistema: una landing con sucursales y términos por país, los correos con los códigos de verificación y un panel de administración para gestionar premios, tiendas, marcas, campañas y reglas de acumulación de puntos.</p>
           <div class="media-grid">
-            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/solucion-cliente.webp" alt="App de clientes: home, catálogo, ficha de producto y transacciones" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/solucion-asesor.webp" alt="Canje en tienda: el asesor elige productos, envía un código y el cliente lo recibe por correo" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/solucion-ecosistema.webp" alt="Landing del programa y panel de administración de premios" loading="lazy"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/solucion-cliente.webp" loading="lazy" decoding="async" width="2768" height="1384" alt="App de clientes: home, catálogo, ficha de producto y transacciones" data-i18n="case.t25" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/solucion-asesor.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Canje en tienda: el asesor elige productos, envía un código y el cliente lo recibe por correo" data-i18n="case.t26" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/getbeautyfull/solucion-ecosistema.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Landing del programa y panel de administración de premios" data-i18n="case.t27" data-i18n-attr="alt"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-label="Resultados">
+    <section class="section section--tight" aria-label="Resultados" data-i18n="case.results" data-i18n-attr="aria-label">
       <div class="container metrics" data-reveal>
-        <div class="metric"><strong class="metric-value">2 apps + web</strong><span class="metric-label">Clientes, asesores, panel de administración, landing y correos, con un solo sistema visual.</span></div>
-        <div class="metric"><strong class="metric-value">3 niveles</strong><span class="metric-label">Beauty Lover, Addict y Holic: más puntos por compra y un color propio en la app.</span></div>
-        <div class="metric"><strong class="metric-value">3 cadenas · 4 países</strong><span class="metric-label">Tiendas por departamentos, Xclaim y MAC Cosmetics, en El Salvador, Guatemala, Costa Rica y Nicaragua.</span></div>
+        <div class="metric"><strong class="metric-value">2 apps + web</strong><span class="metric-label" data-i18n="case.t28">Clientes, asesores, panel de administración, landing y correos, con un solo sistema visual.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t29">3 niveles</strong><span class="metric-label" data-i18n="case.t30">Beauty Lover, Addict y Holic: más puntos por compra y un color propio en la app.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t31">3 cadenas · 4 países</strong><span class="metric-label" data-i18n="case.t32">Tiendas por departamentos, Xclaim y MAC Cosmetics, en El Salvador, Guatemala, Costa Rica y Nicaragua.</span></div>
       </div>
     </section>
 
     <section class="case-section" aria-labelledby="learning-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="learning-title" data-reveal>04. Impacto</h2>
+        <h2 class="case-heading" id="learning-title" data-reveal data-i18n="case.impact">04. Impacto</h2>
         <div class="case-copy" data-reveal>
-          <p>La app se lanzó en 2023 y hoy tiene una base amplia de personas afiliadas. Las cifras pertenecen al área de cosméticos de la empresa y no las comparto; lo que sí puedo mostrar es el alcance del diseño y el criterio detrás de cada decisión.</p>
-          <h3>Qué aprendimos</h3>
-          <p>Diseñar un programa de lealtad es diseñar dos experiencias que dependen una de la otra: si el canje en tienda falla, la promesa de la app se cae. Trabajar con un proveedor externo me confirmó que la trazabilidad importa tanto como la pantalla: nombrar cada diseño con su historia de usuario hace que diseño y desarrollo hablen del mismo alcance. Y diseñar los estados de error desde el principio, en lugar de dejarlos para el final, es lo que hace que un producto se sienta terminado.</p>
+          <p data-i18n="case.t33">La app se lanzó en 2023 y hoy tiene una base amplia de personas afiliadas. Las cifras pertenecen al área de cosméticos de la empresa y no las comparto; lo que sí puedo mostrar es el alcance del diseño y el criterio detrás de cada decisión.</p>
+          <h3 data-i18n="case.learned">Qué aprendimos</h3>
+          <p data-i18n="case.t34">Diseñar un programa de lealtad es diseñar dos experiencias que dependen una de la otra: si el canje en tienda falla, la promesa de la app se cae. Trabajar con un proveedor externo me confirmó que la trazabilidad importa tanto como la pantalla: nombrar cada diseño con su historia de usuario hace que diseño y desarrollo hablen del mismo alcance. Y diseñar los estados de error desde el principio, en lugar de dejarlos para el final, es lo que hace que un producto se sienta terminado.</p>
         </div>
       </div>
     </section>
 
-    <a class="next-project" href="home.html" data-cursor-label="Siguiente">
-      <div class="container"><span class="next-project-label">Siguiente proyecto</span><h2 class="next-project-title"><span>Home</span><span aria-hidden="true">→</span></h2></div>
+    <a class="next-project" href="analitica-dashboard.html" data-cursor-label="Siguiente" data-i18n="case.nextShort" data-i18n-attr="data-cursor-label">
+      <div class="container"><span class="next-project-label" data-i18n="case.next">Siguiente proyecto</span><h2 class="next-project-title"><span>MARI</span><span aria-hidden="true">→</span></h2></div>
     </a>
   </main>
 
-  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects">Volver a proyectos</a></div></footer>
+  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects" data-i18n="case.back">Volver a proyectos</a></div></footer>
 </body>
 </html>

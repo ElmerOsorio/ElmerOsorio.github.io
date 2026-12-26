@@ -12,9 +12,23 @@
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Caso de estudio: diseño de MARI, el panel de analítica que unifica ventas, comportamiento y búsqueda para una operación de ecommerce.">
+  <meta name="description" content="Caso de estudio: diseño de MARI, el panel de analítica que unifica ventas, comportamiento y búsqueda para una operación de ecommerce." data-i18n="case.t1" data-i18n-attr="content">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="canonical" href="https://elmerosorio.github.io/projects/analitica-dashboard.html">
   <title>MARI — Elmer Osorio</title>
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Elmer Osorio">
+  <meta property="og:url" content="https://elmerosorio.github.io/projects/analitica-dashboard.html">
+  <meta property="og:title" content="MARI — Elmer Osorio">
+  <meta property="og:description" content="Caso de estudio: diseño de MARI, el panel de analítica que unifica ventas, comportamiento y búsqueda para una operación de ecommerce.">
+  <meta property="og:image" content="https://elmerosorio.github.io/assets/images/social/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MARI — Elmer Osorio">
+  <meta name="twitter:description" content="Caso de estudio: diseño de MARI, el panel de analítica que unifica ventas, comportamiento y búsqueda para una operación de ecommerce.">
+  <meta name="twitter:image" content="https://elmerosorio.github.io/assets/images/social/og-cover.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,21 +37,18 @@
   <link rel="stylesheet" href="../assets/css/animations.css">
   <link rel="stylesheet" href="../assets/css/responsive.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/split-type" defer></script>
   <script type="module" src="../assets/js/app.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Ir al contenido</a>
+<body data-case="analitica-dashboard">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Ir al contenido</a>
   <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
   <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
   <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
 
   <header class="site-header is-scrolled" data-header>
-    <nav class="nav-shell container" aria-label="Navegación principal">
-      <a class="brand" href="../index.html" aria-label="Ir al inicio">
+    <nav class="nav-shell container" aria-label="Navegación principal" data-i18n="a11y.nav" data-i18n-attr="aria-label">
+      <a class="brand" href="../index.html" aria-label="Ir al inicio" data-i18n="case.home" data-i18n-attr="aria-label">
         <svg class="brand-logo" viewBox="0 0 130 62" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M63.1 17.82V22.71H69.08V23.45H63.1V28.64H70.03V29.36H62.41V17.1H69.82V17.82H63.1Z"/>
           <path d="M80.39 28.65V29.37H74.59V17.1H75.28V28.64H80.39V28.65Z"/>
@@ -56,13 +67,12 @@
         </svg>
       </a>
       <ul class="nav-links">
-        <li><a class="nav-link" href="../index.html#about">Perfil</a></li>
-        <li><a class="nav-link" href="../index.html#projects">Proyectos</a></li>
-        <li><a class="nav-link" href="../blog/index.html">Blog</a></li>
-        <li><a class="nav-link" href="../index.html#contact">Contacto</a></li>
+        <li><a class="nav-link" href="../index.html#about" data-i18n="nav.profile">Perfil</a></li>
+        <li><a class="nav-link" href="../index.html#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a class="nav-link" href="../index.html#contact" data-i18n="nav.contact">Contacto</a></li>
       </ul>
       <div class="nav-end">
-        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-lang-toggle>
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-i18n="a11y.lang" data-i18n-attr="aria-label" data-lang-toggle>
           <button type="button" data-lang-btn="es">ES</button>
           <button type="button" data-lang-btn="en">EN</button>
         </div>
@@ -92,35 +102,36 @@
     <header class="project-hero">
       <div class="container project-hero-grid">
         <div data-reveal>
-          <p class="project-kicker">Retail · Analítica de producto · 2025–2026</p>
-          <h1 class="project-main-title">MARI: un panel que responde "¿cómo nos fue hoy?" en un solo lugar.</h1>
-          <p class="project-summary muted">Los equipos ya medían ventas, comportamiento y búsquedas, pero no tenían tiempo: cruzar esas tres fuentes a mano para armar un solo reporte tomaba hasta 22 horas. Diseñé un panel que las junta automáticamente y entrega el mismo análisis en media hora, listo para decidir, dar seguimiento a los cambios y medir qué tan bien funcionó cada ajuste.</p>
+          <p class="project-kicker" data-i18n="case.t2">Retail · Analítica de producto · 2025–2026</p>
+          <h1 class="project-main-title" data-i18n="case.t3">MARI: un panel que responde “¿cómo nos fue hoy?” en un solo lugar.</h1>
+          <p class="project-summary muted" data-i18n="case.t4">Los equipos ya medían ventas, comportamiento y búsquedas, pero no tenían tiempo: cruzar esas tres fuentes a mano para armar un solo reporte tomaba hasta 22 horas. Diseñé un panel que las junta automáticamente y entrega el mismo análisis en media hora, listo para decidir, dar seguimiento a los cambios y medir qué tan bien funcionó cada ajuste.</p>
         </div>
         <dl class="project-facts" data-reveal>
-          <div><dt>Rol</dt><dd>UX Lead / Product Designer</dd></div>
-          <div><dt>Equipo</dt><dd>Producto, Analítica, Marketing, Merchandising</dd></div>
-          <div><dt>Duración</dt><dd>Proceso iterativo, varios ciclos de revisión</dd></div>
-          <div><dt>Alcance</dt><dd>Investigación, IA, sistema visual, componentes de datos y recomendaciones</dd></div>
-          <div><dt>Herramientas</dt><dd>Figma, Claude</dd></div>
+          <div><dt data-i18n="case.role">Rol</dt><dd>UX Lead / Product Designer</dd></div>
+          <div><dt data-i18n="case.team">Equipo</dt><dd data-i18n="case.t5">Producto, Analítica, Marketing, Merchandising</dd></div>
+          <div><dt data-i18n="case.duration">Duración</dt><dd data-i18n="case.t6">Proceso iterativo, varios ciclos de revisión</dd></div>
+          <div><dt data-i18n="case.scope">Alcance</dt><dd data-i18n="case.t7">Investigación, IA, sistema visual, componentes de datos y recomendaciones</dd></div>
+          <div><dt data-i18n="case.tools">Herramientas</dt><dd>Figma, Claude</dd></div>
         </dl>
       </div>
     </header>
 
     <div class="project-cover" data-reveal="scale">
-      <img class="case-image" src="../assets/images/analitica-dashboard/cover.webp" alt="Vista general del panel, con datos de ejemplo" loading="lazy">
+      <img class="case-image" src="../assets/images/analitica-dashboard/cover.webp" srcset="../assets/images/analitica-dashboard/cover-1000.webp 1000w, ../assets/images/analitica-dashboard/cover.webp 1920w" sizes="94vw" fetchpriority="high" width="1920" height="1080" alt="Resumen general de MARI con navegación lateral, ventas por día, embudo y ventas por canal, con datos ilustrativos" data-i18n="case.t8" data-i18n-attr="alt">
     </div>
+    <p class="media-note container" data-i18n="case.t9">Las cifras de estas pantallas son ilustrativas. Los datos reales son confidenciales.</p>
 
     <section class="case-section" aria-labelledby="overview-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="overview-title" data-reveal>01. Contexto</h2>
+        <h2 class="case-heading" id="overview-title" data-reveal data-i18n="case.context">01. Contexto</h2>
         <div class="case-copy" data-reveal>
-          <p>Las ventas, el comportamiento de navegación y las búsquedas ya se medían, cada una en su propia plataforma y con su propio responsable. Lo que faltaba era leerlas juntas: cuadrar periodos, cruzar las tres fuentes a mano y armar un reporte claro podía tomar hasta 22 horas. Y cuando el reporte por fin estaba listo, casi siempre era tarde para actuar sobre lo que decía.</p>
-          <h3>El reto</h3>
-          <p>El problema nunca fue el acceso a los datos, sino la velocidad. Si el análisis tarda más que el ciclo de decisión del negocio, el dato deja de servir para decidir y se vuelve historia: algo que se archiva, no algo sobre lo que se actúa.</p>
+          <p data-i18n="case.t10">Las ventas, el comportamiento de navegación y las búsquedas ya se medían, cada una en su propia plataforma y con su propio responsable. Lo que faltaba era leerlas juntas: cuadrar periodos, cruzar las tres fuentes a mano y armar un reporte claro podía tomar hasta 22 horas. Y cuando el reporte por fin estaba listo, casi siempre era tarde para actuar sobre lo que decía.</p>
+          <h3 data-i18n="case.challenge">El reto</h3>
+          <p data-i18n="case.t11">El problema nunca fue el acceso a los datos, sino la velocidad. Si el análisis tarda más que el ciclo de decisión del negocio, el dato deja de servir para decidir y se vuelve historia: algo que se archiva, no algo sobre lo que se actúa.</p>
           <ul class="case-list">
-            <li>Cruzar a mano ventas, comportamiento y búsquedas tomaba hasta 22 horas por ciclo.</li>
-            <li>Dirección, marketing y merchandising necesitaban leer la misma información, pero no de la misma forma.</li>
-            <li>El objetivo no era tener otro reporte, sino decidir más rápido qué ajustar en el sitio.</li>
+            <li data-i18n="case.t12">Cruzar a mano ventas, comportamiento y búsquedas tomaba hasta 22 horas por ciclo.</li>
+            <li data-i18n="case.t13">Dirección, marketing y merchandising necesitaban leer la misma información, pero no de la misma forma.</li>
+            <li data-i18n="case.t14">El objetivo no era tener otro reporte, sino decidir más rápido qué ajustar en el sitio.</li>
           </ul>
         </div>
       </div>
@@ -128,18 +139,18 @@
 
     <section class="case-section" aria-labelledby="process-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="process-title" data-reveal>02. Proceso</h2>
+        <h2 class="case-heading" id="process-title" data-reveal data-i18n="case.process">02. Proceso</h2>
         <div class="case-copy" data-reveal>
-          <p>Esto empezó como una pregunta de UX, no como un proyecto de dashboard: ¿de verdad entendíamos a los usuarios del sitio y lo que hacían en él? Necesitábamos ajustar la experiencia con datos y no solo con intuición, y en un ecommerce con categorías tan distintas eso no era sencillo. Quien compra un electrodoméstico no se comporta como quien compra ropa, y sin entender esa diferencia, cualquier cambio en el sitio era una apuesta a ciegas.</p>
-          <p>Con el tiempo, esa pregunta dejó de ser solo nuestra. Otros equipos empezaron a pedir la misma claridad sobre sus propias categorías, para tomar decisiones comerciales con datos y no con corazonadas. El proyecto pasó de "entender al usuario" a "darle a cada equipo la lectura que necesita", y esa fue, en el fondo, la primera gran decisión de diseño: una vista por rol.</p>
-          <h3>Investigación y definición</h3>
-          <p>La investigación se enfocó menos en qué datos existían y más en cómo se presentaban. Al hablar con quienes usaban esta información todos los días, noté algo que se repetía: todos terminaban exportando los datos a su propia hoja de cálculo para leerlos a su manera. Esa señal definió el diseño. En lugar de una sola vista general, creamos filtros por perfil que ponen primero los datos más relevantes para cada persona, sin perder el resumen general como punto de partida.</p>
-          <h3>Diseño y validación</h3>
-          <p>El sistema visual pasó por varias rondas de revisión durante varias semanas. La barra de filtros se redujo a una sola fila, los hallazgos y alertas pasaron a su propio bloque para no competir con los datos, y los pendientes y el backlog se movieron al final para no interrumpir la lectura. Un mismo componente de barra horizontal terminó sirviendo para el embudo de conversión y para las comparaciones entre mercados: menos piezas visuales para cubrir más casos.</p>
+          <p data-i18n="case.t15">Esto empezó como una pregunta de UX, no como un proyecto de dashboard: ¿de verdad entendíamos a los usuarios del sitio y lo que hacían en él? Necesitábamos ajustar la experiencia con datos y no solo con intuición, y en un ecommerce con categorías tan distintas eso no era sencillo. Quien compra un electrodoméstico no se comporta como quien compra ropa, y sin entender esa diferencia, cualquier cambio en el sitio era una apuesta a ciegas.</p>
+          <p data-i18n="case.t16">Con el tiempo, esa pregunta dejó de ser solo nuestra. Otros equipos empezaron a pedir la misma claridad sobre sus propias categorías, para tomar decisiones comerciales con datos y no con corazonadas. El proyecto pasó de "entender al usuario" a "darle a cada equipo la lectura que necesita", y esa fue, en el fondo, la primera gran decisión de diseño: una vista por rol.</p>
+          <h3 data-i18n="case.research">Investigación y definición</h3>
+          <p data-i18n="case.t17">La investigación se enfocó menos en qué datos existían y más en cómo se presentaban. Al hablar con quienes usaban esta información todos los días, noté algo que se repetía: todos terminaban exportando los datos a su propia hoja de cálculo para leerlos a su manera. Esa señal definió el diseño. En lugar de una sola vista general, creamos filtros por perfil que ponen primero los datos más relevantes para cada persona, sin perder el resumen general como punto de partida.</p>
+          <h3 data-i18n="case.validation">Diseño y validación</h3>
+          <p data-i18n="case.t18">El sistema visual pasó por varias rondas de revisión durante varias semanas. La barra de filtros se redujo a una sola fila, los hallazgos y alertas pasaron a su propio bloque para no competir con los datos, y los pendientes y el backlog se movieron al final para no interrumpir la lectura. Un mismo componente de barra horizontal terminó sirviendo para el embudo de conversión y para las comparaciones entre mercados: menos piezas visuales para cubrir más casos.</p>
           <div class="media-grid">
-            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/proceso-mapa.webp" alt="Mapa de preguntas por audiencia, agrupadas por rol" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/proceso-jerarquia.webp" alt="Antes y después de una revisión de jerarquía visual" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/proceso-componentes.webp" alt="Muestra del sistema de color, tipografía y estados" loading="lazy"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/proceso-mapa.webp" loading="lazy" decoding="async" width="1800" height="900" alt="Mapa de preguntas por audiencia, agrupadas por rol" data-i18n="case.t19" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/proceso-jerarquia.webp" loading="lazy" decoding="async" width="1200" height="900" alt="Antes y después de una revisión de jerarquía visual" data-i18n="case.t20" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/proceso-componentes.webp" loading="lazy" decoding="async" width="1200" height="900" alt="Muestra del sistema de color, tipografía y estados" data-i18n="case.t21" data-i18n-attr="alt"></div>
           </div>
         </div>
       </div>
@@ -147,45 +158,45 @@
 
     <section class="case-section" aria-labelledby="solution-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="solution-title" data-reveal>03. Solución</h2>
+        <h2 class="case-heading" id="solution-title" data-reveal data-i18n="case.solution">03. Solución</h2>
         <div class="case-copy" data-reveal>
-          <p>El panel organiza todo por módulos en una navegación lateral (resumen general, rendimiento del home, catálogo, producto, adquisición y búsqueda, y checkout), con un selector de periodo y de comparación que siempre está visible arriba. Así, cada sección responde la misma pregunta de fondo sin que nadie tenga que recalcular nada. Un mapa de calor de las interacciones en el home le muestra a merchandising, de un vistazo, qué bloques reciben atención real, y una capa de hallazgos y alertas destaca automáticamente lo que se sale de lo esperado, en lugar de dejarlo escondido en una tabla. Todo el panel vive en una sola página independiente, construida con ayuda de Claude. Eso me permitió iterar la interfaz y la lógica de datos directamente, sin esperar turno en el backlog de desarrollo para cada ajuste.</p>
-          <p>El cruce de ventas, comportamiento y búsquedas que antes tomaba hasta 22 horas de trabajo manual, ahora el panel lo arma solo en unos 30 minutos. Con eso resuelto, queda tiempo para lo que de verdad importa: decidir con información actualizada, dar seguimiento a cada cambio que se implementa y medir el rendimiento del sitio con el detalle suficiente para saber qué funciona y qué no.</p>
-          <h3>De hallazgo a tarea</h3>
-          <p>El panel tampoco se queda en el diagnóstico. Cada comparación relevante, como un bloque del catálogo que cayó frente a su periodo de referencia o un segmento que responde mejor a cierto tipo de contenido, se convierte en una sugerencia concreta para mover la venta. Esa sugerencia entra a un backlog con responsable y estado. El dato deja de ser algo que alguien interpreta en una reunión y pasa a ser una tarea que alguien tiene que mover.</p>
+          <p data-i18n="case.t22">El panel organiza todo por módulos en una navegación lateral (resumen general, rendimiento del home, catálogo, producto, adquisición y búsqueda, y checkout), con un selector de periodo y de comparación que siempre está visible arriba. Así, cada sección responde la misma pregunta de fondo sin que nadie tenga que recalcular nada. Un mapa de calor de las interacciones en el home le muestra a merchandising, de un vistazo, qué bloques reciben atención real, y una capa de hallazgos y alertas destaca automáticamente lo que se sale de lo esperado, en lugar de dejarlo escondido en una tabla. Todo el panel vive en una sola página independiente, construida con ayuda de Claude. Eso me permitió iterar la interfaz y la lógica de datos directamente, sin esperar turno en el backlog de desarrollo para cada ajuste.</p>
+          <p data-i18n="case.t23">El cruce de ventas, comportamiento y búsquedas que antes tomaba hasta 22 horas de trabajo manual, ahora el panel lo arma solo en unos 30 minutos. Con eso resuelto, queda tiempo para lo que de verdad importa: decidir con información actualizada, dar seguimiento a cada cambio que se implementa y medir el rendimiento del sitio con el detalle suficiente para saber qué funciona y qué no.</p>
+          <h3 data-i18n="case.t24">De hallazgo a tarea</h3>
+          <p data-i18n="case.t25">El panel tampoco se queda en el diagnóstico. Cada comparación relevante, como un bloque del catálogo que cayó frente a su periodo de referencia o un segmento que responde mejor a cierto tipo de contenido, se convierte en una sugerencia concreta para mover la venta. Esa sugerencia entra a un backlog con responsable y estado. El dato deja de ser algo que alguien interpreta en una reunión y pasa a ser una tarea que alguien tiene que mover.</p>
           <div class="media-grid">
-            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/solucion-principal.webp" alt="Vista principal del panel, con datos de ejemplo" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/solucion-rol.webp" alt="Vista filtrada por rol, con datos de ejemplo" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/solucion-backlog.webp" alt="Backlog de sugerencias, cada una con responsable y estado" loading="lazy"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/solucion-principal.webp" loading="lazy" decoding="async" width="1800" height="900" alt="Rendimiento del home: mapa de calor de clics por bloque, con hallazgos y alertas, con datos ilustrativos" data-i18n="case.t26" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/solucion-rol.webp" loading="lazy" decoding="async" width="1200" height="900" alt="La misma semana vista por dirección, marketing y merchandising, con datos ilustrativos" data-i18n="case.t27" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/analitica-dashboard/solucion-backlog.webp" loading="lazy" decoding="async" width="1200" height="900" alt="Backlog de sugerencias, cada una con responsable y estado" data-i18n="case.t28" data-i18n-attr="alt"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-label="Resultados">
+    <section class="section section--tight" aria-label="Resultados" data-i18n="case.results" data-i18n-attr="aria-label">
       <div class="container metrics" data-reveal>
-        <div class="metric"><strong class="metric-value">22h → 30 min</strong><span class="metric-label">Lo que antes tomaba casi un día de trabajo manual, ahora se arma en media hora.</span></div>
-        <div class="metric"><strong class="metric-value">Por rol</strong><span class="metric-label">Dirección, marketing y merchandising ven la misma información, ordenada según lo que cada uno necesita.</span></div>
-        <div class="metric"><strong class="metric-value">Insight → Tarea</strong><span class="metric-label">Cada comparación relevante se convierte en una sugerencia con responsable y estado.</span></div>
+        <div class="metric"><strong class="metric-value">22h → 30 min</strong><span class="metric-label" data-i18n="case.t29">Lo que antes tomaba casi un día de trabajo manual, ahora se arma en media hora.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t30">Por rol</strong><span class="metric-label" data-i18n="case.t31">Dirección, marketing y merchandising ven la misma información, ordenada según lo que cada uno necesita.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t32">Insight → Tarea</strong><span class="metric-label" data-i18n="case.t33">Cada comparación relevante se convierte en una sugerencia con responsable y estado.</span></div>
       </div>
     </section>
 
     <section class="case-section" aria-labelledby="learning-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="learning-title" data-reveal>04. Impacto</h2>
+        <h2 class="case-heading" id="learning-title" data-reveal data-i18n="case.impact">04. Impacto</h2>
         <div class="case-copy" data-reveal>
-          <p>El panel se volvió el punto de partida de las conversaciones diarias entre equipos que antes no compartían una misma fuente de información. Las sugerencias con responsable ayudaron a que esas conversaciones terminaran en una tarea en marcha y no solo en un diagnóstico compartido. Las cifras exactas de este proyecto son confidenciales y las omito a propósito; lo que sí puedo compartir es el criterio detrás de cada decisión de diseño.</p>
-          <h3>Qué aprendimos</h3>
-          <p>Una vista por rol importa tanto como los datos: la misma información, ordenada de otra forma, cambia qué tan rápido alguien actúa. También confirmé que las herramientas internas exigen la misma disciplina que un producto para clientes: investigar con quienes las usan a diario, iterar a la vista de todos y quitar fricción antes que sumar funciones. Y aprendí que un dashboard solo cambia comportamientos cuando termina en una acción con responsable: mostrar el dato correcto no basta si nadie se hace cargo de actuar.</p>
+          <p data-i18n="case.t34">El panel se volvió el punto de partida de las conversaciones diarias entre equipos que antes no compartían una misma fuente de información. Las sugerencias con responsable ayudaron a que esas conversaciones terminaran en una tarea en marcha y no solo en un diagnóstico compartido. Las cifras exactas de este proyecto son confidenciales y las omito a propósito; lo que sí puedo compartir es el criterio detrás de cada decisión de diseño.</p>
+          <h3 data-i18n="case.learned">Qué aprendimos</h3>
+          <p data-i18n="case.t35">Una vista por rol importa tanto como los datos: la misma información, ordenada de otra forma, cambia qué tan rápido alguien actúa. También confirmé que las herramientas internas exigen la misma disciplina que un producto para clientes: investigar con quienes las usan a diario, iterar a la vista de todos y quitar fricción antes que sumar funciones. Y aprendí que un dashboard solo cambia comportamientos cuando termina en una acción con responsable: mostrar el dato correcto no basta si nadie se hace cargo de actuar.</p>
         </div>
       </div>
     </section>
 
-    <a class="next-project" href="home.html" data-cursor-label="Siguiente">
-      <div class="container"><span class="next-project-label">Siguiente proyecto</span><h2 class="next-project-title"><span>Home</span><span aria-hidden="true">→</span></h2></div>
+    <a class="next-project" href="home.html" data-cursor-label="Siguiente" data-i18n="case.nextShort" data-i18n-attr="data-cursor-label">
+      <div class="container"><span class="next-project-label" data-i18n="case.next">Siguiente proyecto</span><h2 class="next-project-title"><span>Home</span><span aria-hidden="true">→</span></h2></div>
     </a>
   </main>
 
-  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects">Volver a proyectos</a></div></footer>
+  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects" data-i18n="case.back">Volver a proyectos</a></div></footer>
 </body>
 </html>

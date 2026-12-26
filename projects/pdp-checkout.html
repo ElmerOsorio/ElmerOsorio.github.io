@@ -12,7 +12,7 @@
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rediseño de la ficha de producto de un ecommerce con el design system ROMBO: precio, cuotas, entrega y protección a primera vista, en desktop y móvil.">
+  <meta name="description" content="Rediseño de la ficha de producto de un ecommerce con el design system ROMBO: precio, cuotas, entrega y protección a primera vista, en desktop y móvil." data-i18n="case.t1" data-i18n-attr="content">
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <link rel="canonical" href="https://elmerosorio.github.io/projects/pdp-checkout.html">
   <title>PDP — Elmer Osorio</title>
@@ -37,20 +37,17 @@
   <link rel="stylesheet" href="../assets/css/animations.css">
   <link rel="stylesheet" href="../assets/css/responsive.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.8/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/split-type" defer></script>
   <script type="module" src="../assets/js/app.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Ir al contenido</a>
+<body data-case="pdp-checkout">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Ir al contenido</a>
   <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
   <div class="cursor-ring" data-cursor-ring aria-hidden="true"></div>
 
   <header class="site-header is-scrolled" data-header>
-    <nav class="nav-shell container" aria-label="Navegación principal">
-      <a class="brand" href="../index.html" aria-label="Ir al inicio">
+    <nav class="nav-shell container" aria-label="Navegación principal" data-i18n="a11y.nav" data-i18n-attr="aria-label">
+      <a class="brand" href="../index.html" aria-label="Ir al inicio" data-i18n="case.home" data-i18n-attr="aria-label">
         <svg class="brand-logo" viewBox="0 0 130 62" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M63.1 17.82V22.71H69.08V23.45H63.1V28.64H70.03V29.36H62.41V17.1H69.82V17.82H63.1Z"/>
           <path d="M80.39 28.65V29.37H74.59V17.1H75.28V28.64H80.39V28.65Z"/>
@@ -69,16 +66,33 @@
         </svg>
       </a>
       <ul class="nav-links">
-        <li><a class="nav-link" href="../index.html#about">Perfil</a></li>
-        <li><a class="nav-link" href="../index.html#projects">Proyectos</a></li>
-        <li><a class="nav-link" href="../blog/index.html">Blog</a></li>
-        <li><a class="nav-link" href="../index.html#contact">Contacto</a></li>
+        <li><a class="nav-link" href="../index.html#about" data-i18n="nav.profile">Perfil</a></li>
+        <li><a class="nav-link" href="../index.html#projects" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a class="nav-link" href="../index.html#contact" data-i18n="nav.contact">Contacto</a></li>
       </ul>
       <div class="nav-end">
-        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-lang-toggle>
+        <div class="lang-toggle" role="group" aria-label="Seleccionar idioma" data-i18n="a11y.lang" data-i18n-attr="aria-label" data-lang-toggle>
           <button type="button" data-lang-btn="es">ES</button>
           <button type="button" data-lang-btn="en">EN</button>
         </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro" data-theme-toggle data-magnetic>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <g>
+              <line x1="12" y1="1.8" x2="12" y2="4.6"></line>
+              <line x1="12" y1="19.4" x2="12" y2="22.2"></line>
+              <line x1="1.8" y1="12" x2="4.6" y2="12"></line>
+              <line x1="19.4" y1="12" x2="22.2" y2="12"></line>
+              <line x1="4.5" y1="4.5" x2="6.5" y2="6.5"></line>
+              <line x1="17.5" y1="17.5" x2="19.5" y2="19.5"></line>
+              <line x1="4.5" y1="19.5" x2="6.5" y2="17.5"></line>
+              <line x1="17.5" y1="6.5" x2="19.5" y2="4.5"></line>
+            </g>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.6 15.1A8.7 8.7 0 1 1 8.9 3.4a7 7 0 0 0 11.7 11.7Z"></path>
+          </svg>
+        </button>
       </div>
     </nav>
   </header>
@@ -87,35 +101,35 @@
     <header class="project-hero">
       <div class="container project-hero-grid">
         <div data-reveal>
-          <p class="project-kicker">Retail · Ecommerce · Rediseño de PDP · 2026</p>
-          <h1 class="project-main-title">PDP: todo lo necesario para decidir la compra, a primera vista.</h1>
-          <p class="project-summary muted">La ficha de producto de 2025 ya tenía la información necesaria para comprar (entrega, cuotas y protección), pero repartida en textos que había que leer y buscar. La rediseñé con ROMBO, el design system del sitio, para que desde la primera vista quede claro qué compras, cuánto pagas y cómo te llega, en desktop y en móvil. Hoy ya está en producción.</p>
+          <p class="project-kicker" data-i18n="case.t2">Retail · Ecommerce · Rediseño de PDP · 2026</p>
+          <h1 class="project-main-title" data-i18n="case.t3">PDP: todo lo necesario para decidir la compra, a primera vista.</h1>
+          <p class="project-summary muted" data-i18n="case.t4">La ficha de producto de 2025 ya tenía la información necesaria para comprar (entrega, cuotas y protección), pero repartida en textos que había que leer y buscar. La rediseñé con ROMBO, el design system del sitio, para que desde la primera vista quede claro qué compras, cuánto pagas y cómo te llega, en desktop y en móvil. Hoy ya está en producción.</p>
         </div>
         <dl class="project-facts" data-reveal>
-          <div><dt>Rol</dt><dd>UX Lead / Product Designer</dd></div>
-          <div><dt>Equipo</dt><dd>Producto, Tecnología, Negocio</dd></div>
-          <div><dt>Duración</dt><dd>Proceso iterativo, a partir de datos de uso de 2025</dd></div>
-          <div><dt>Alcance</dt><dd>PDP desktop y móvil, componentes del design system ROMBO</dd></div>
-          <div><dt>Herramientas</dt><dd>Figma, Hotjar, Clarity</dd></div>
+          <div><dt data-i18n="case.role">Rol</dt><dd>UX Lead / Product Designer</dd></div>
+          <div><dt data-i18n="case.team">Equipo</dt><dd data-i18n="case.t5">Producto, Tecnología, Negocio</dd></div>
+          <div><dt data-i18n="case.duration">Duración</dt><dd data-i18n="case.t6">Proceso iterativo, a partir de datos de uso de 2025</dd></div>
+          <div><dt data-i18n="case.scope">Alcance</dt><dd data-i18n="case.t7">PDP desktop y móvil, componentes del design system ROMBO</dd></div>
+          <div><dt data-i18n="case.tools">Herramientas</dt><dd>Figma, Hotjar, Clarity</dd></div>
         </dl>
       </div>
     </header>
 
     <div class="project-cover" data-reveal="scale">
-      <img class="case-image" src="../assets/images/pdp-checkout/cover.webp" alt="La PDP en ROMBO, en desktop y en móvil" loading="lazy">
+      <img class="case-image" src="../assets/images/pdp-checkout/cover.webp" srcset="../assets/images/pdp-checkout/cover-1000.webp 1000w, ../assets/images/pdp-checkout/cover.webp 2776w" sizes="94vw" fetchpriority="high" width="2776" height="1562" alt="La PDP en ROMBO, en desktop y en móvil" data-i18n="case.t8" data-i18n-attr="alt">
     </div>
 
     <section class="case-section" aria-labelledby="overview-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="overview-title" data-reveal>01. Contexto</h2>
+        <h2 class="case-heading" id="overview-title" data-reveal data-i18n="case.context">01. Contexto</h2>
         <div class="case-copy" data-reveal>
-          <p>La ficha de producto es donde se decide la compra. En 2025, la PDP ya mostraba casi todo lo necesario: métodos de entrega, cuotas y el plan de protección. El problema era cómo lo mostraba. La entrega aparecía como un texto informativo, las especificaciones como una lista con "Ver más" y cada bloque tenía su propio estilo (un banner verde, un video, una lista de viñetas), porque se había construido antes de que existiera ROMBO.</p>
-          <h3>El reto</h3>
-          <p>La información estaba, pero no ayudaba a decidir. Para saber cuánto iba a pagar en total y cómo le llegaba el producto, el usuario tenía que leer, desplegar y, muchas veces, llegar hasta el carrito.</p>
+          <p data-i18n="case.t9">La ficha de producto es donde se decide la compra. En 2025, la PDP ya mostraba casi todo lo necesario: métodos de entrega, cuotas y el plan de protección. El problema era cómo lo mostraba. La entrega aparecía como un texto informativo, las especificaciones como una lista con "Ver más" y cada bloque tenía su propio estilo (un banner verde, un video, una lista de viñetas), porque se había construido antes de que existiera ROMBO.</p>
+          <h3 data-i18n="case.challenge">El reto</h3>
+          <p data-i18n="case.t10">La información estaba, pero no ayudaba a decidir. Para saber cuánto iba a pagar en total y cómo le llegaba el producto, el usuario tenía que leer, desplegar y, muchas veces, llegar hasta el carrito.</p>
           <ul class="case-list">
-            <li>Entrega, especificaciones y cuotas se leían como texto; no se podían elegir ni comparar de un vistazo.</li>
-            <li>El usuario necesitaba responder tres preguntas sin salir de la ficha: qué compra, cuánto paga y cómo le llega.</li>
-            <li>El negocio necesitaba que servicios como el ensamble y el plan de protección se vieran en el momento de decidir, no después.</li>
+            <li data-i18n="case.t11">Entrega, especificaciones y cuotas se leían como texto; no se podían elegir ni comparar de un vistazo.</li>
+            <li data-i18n="case.t12">El usuario necesitaba responder tres preguntas sin salir de la ficha: qué compra, cuánto paga y cómo le llega.</li>
+            <li data-i18n="case.t13">El negocio necesitaba que servicios como el ensamble y el plan de protección se vieran en el momento de decidir, no después.</li>
           </ul>
         </div>
       </div>
@@ -123,18 +137,18 @@
 
     <section class="case-section" aria-labelledby="process-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="process-title" data-reveal>02. Proceso</h2>
+        <h2 class="case-heading" id="process-title" data-reveal data-i18n="case.process">02. Proceso</h2>
         <div class="case-copy" data-reveal>
-          <p>No empecé desde cero: la PDP de 2025 ya tenía tráfico y datos de uso. Antes de rediseñar, revisé qué hacía la gente en ella.</p>
-          <h3>Investigación y definición</h3>
-          <p>Revisé los mapas de calor de Hotjar de abril a junio de 2025 (scroll, clics y engagement), en desktop y en móvil, para categorías de ticket alto como refrigeradoras, lavadoras y televisores. En móvil, el pliegue promedio quedaba justo debajo de "Agregar al carrito": una cuarta parte de los visitantes se iba antes de llegar al plan de protección y solo la mitad llegaba a los productos relacionados. Además, los clics se iban a buscar información que no estaba a la vista, como el "Ver más" de las especificaciones, el enlace de comentarios junto a la referencia y los acordeones de la descripción.</p>
-          <p>De ahí salió la definición. La primera vista tenía que responder tres preguntas: ¿qué es?, ¿cuánto pago realmente? y ¿cómo me llega? Cada una se convirtió en una columna.</p>
-          <h3>Diseño</h3>
-          <p>Construí cada pieza con componentes de ROMBO, no como excepciones de una sola página. Las especificaciones clave pasaron de una lista de viñetas a una vista rápida con íconos. Los métodos de entrega pasaron de un texto informativo a un selector con costo y ubicación. El ensamble se volvió un complemento que se agrega con un clic, y el plan de protección cambió el video por planes y beneficios a la vista. Junto al botón de compra quedaron tres garantías (quién vende, devolución en 30 días y satisfacción) para que la confianza esté justo donde se decide. En móvil, el título y la calificación van antes de la galería, la descripción y las especificaciones se pliegan en acordeones y el botón de compra queda fijo abajo.</p>
+          <p data-i18n="case.t14">No empecé desde cero: la PDP de 2025 ya tenía tráfico y datos de uso. Antes de rediseñar, revisé qué hacía la gente en ella.</p>
+          <h3 data-i18n="case.research">Investigación y definición</h3>
+          <p data-i18n="case.t15">Revisé los mapas de calor de Hotjar de abril a junio de 2025 (scroll, clics y engagement), en desktop y en móvil, para categorías de ticket alto como refrigeradoras, lavadoras y televisores. En móvil, el pliegue promedio quedaba justo debajo de "Agregar al carrito": una cuarta parte de los visitantes se iba antes de llegar al plan de protección y solo la mitad llegaba a los productos relacionados. Además, los clics se iban a buscar información que no estaba a la vista, como el "Ver más" de las especificaciones, el enlace de comentarios junto a la referencia y los acordeones de la descripción.</p>
+          <p data-i18n="case.t16">De ahí salió la definición. La primera vista tenía que responder tres preguntas: ¿qué es?, ¿cuánto pago realmente? y ¿cómo me llega? Cada una se convirtió en una columna.</p>
+          <h3 data-i18n="case.design">Diseño</h3>
+          <p data-i18n="case.t17">Construí cada pieza con componentes de ROMBO, no como excepciones de una sola página. Las especificaciones clave pasaron de una lista de viñetas a una vista rápida con íconos. Los métodos de entrega pasaron de un texto informativo a un selector con costo y ubicación. El ensamble se volvió un complemento que se agrega con un clic, y el plan de protección cambió el video por planes y beneficios a la vista. Junto al botón de compra quedaron tres garantías (quién vende, devolución en 30 días y satisfacción) para que la confianza esté justo donde se decide. En móvil, el título y la calificación van antes de la galería, la descripción y las especificaciones se pliegan en acordeones y el botón de compra queda fijo abajo.</p>
           <div class="media-grid">
-            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/proceso-antes-despues.webp" alt="Antes y después: la PDP de 2025 con su mapa de clics, junto a la PDP en ROMBO" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/proceso-mapa-clics.webp" alt="Mapa de clics de la PDP móvil en 2025: primera pantalla y parte baja de la página" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/proceso-componentes.webp" alt="Componentes de ROMBO: vista rápida, selector de entrega, caja de compra y plan de protección" loading="lazy"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/proceso-antes-despues.webp" loading="lazy" decoding="async" width="2768" height="1384" alt="Antes y después: la PDP de 2025 con su mapa de clics, junto a la PDP en ROMBO" data-i18n="case.t18" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/proceso-mapa-clics.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Mapa de clics de la PDP móvil en 2025: primera pantalla y parte baja de la página" data-i18n="case.t19" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/proceso-componentes.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Componentes de ROMBO: vista rápida, selector de entrega, caja de compra y plan de protección" data-i18n="case.t20" data-i18n-attr="alt"></div>
           </div>
         </div>
       </div>
@@ -142,44 +156,44 @@
 
     <section class="case-section" aria-labelledby="solution-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="solution-title" data-reveal>03. Solución</h2>
+        <h2 class="case-heading" id="solution-title" data-reveal data-i18n="case.solution">03. Solución</h2>
         <div class="case-copy" data-reveal>
-          <p>La primera vista se organiza en tres columnas. La primera es la galería, con los botones de favorito y compartir a la mano. La segunda explica qué es y cómo llega, con la vista rápida y el selector de entrega. La tercera muestra cuánto pagas: precio normal, precio de oferta y precio con la tarjeta de la tienda, las cuotas, el botón de compra, el ensamble, las garantías y el plan de protección. Más abajo están la barra de confianza, la descripción, una tabla de especificaciones en dos columnas y las reseñas, con su distribución y la marca de compra verificada.</p>
-          <h3>Móvil: la compra siempre a mano</h3>
-          <p>En móvil se mantiene la misma estructura en una sola columna, con una barra fija que deja siempre a la vista la cantidad y "Agregar al carrito", además de accesos a entrega, devoluciones y protección. Lo que se consulta con menos frecuencia, como la descripción y las especificaciones completas, se pliega para que la página no se haga tan larga.</p>
+          <p data-i18n="case.t21">La primera vista se organiza en tres columnas. La primera es la galería, con los botones de favorito y compartir a la mano. La segunda explica qué es y cómo llega, con la vista rápida y el selector de entrega. La tercera muestra cuánto pagas: precio normal, precio de oferta y precio con la tarjeta de la tienda, las cuotas, el botón de compra, el ensamble, las garantías y el plan de protección. Más abajo están la barra de confianza, la descripción, una tabla de especificaciones en dos columnas y las reseñas, con su distribución y la marca de compra verificada.</p>
+          <h3 data-i18n="case.t22">Móvil: la compra siempre a mano</h3>
+          <p data-i18n="case.t23">En móvil se mantiene la misma estructura en una sola columna, con una barra fija que deja siempre a la vista la cantidad y "Agregar al carrito", además de accesos a entrega, devoluciones y protección. Lo que se consulta con menos frecuencia, como la descripción y las especificaciones completas, se pliega para que la página no se haga tan larga.</p>
           <div class="media-grid">
-            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/solucion-principal.webp" alt="Primera vista de la PDP en desktop: galería, vista rápida y entrega, caja de compra y plan de protección" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/solucion-movil.webp" alt="PDP en móvil: primera pantalla y bloque de entrega y protección, con la barra de compra fija" loading="lazy"></div>
-            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/solucion-resenas.webp" alt="Descripción, especificaciones y reseñas en móvil, y resumen de reseñas en desktop" loading="lazy"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/solucion-principal.webp" loading="lazy" decoding="async" width="2768" height="1384" alt="Primera vista de la PDP en desktop: galería, vista rápida y entrega, caja de compra y plan de protección" data-i18n="case.t24" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/solucion-movil.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="PDP en móvil: primera pantalla y bloque de entrega y protección, con la barra de compra fija" data-i18n="case.t25" data-i18n-attr="alt"></div>
+            <div class="media-frame"><img class="case-image" src="../assets/images/pdp-checkout/solucion-resenas.webp" loading="lazy" decoding="async" width="1404" height="1080" alt="Descripción, especificaciones y reseñas en móvil, y resumen de reseñas en desktop" data-i18n="case.t26" data-i18n-attr="alt"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight" aria-label="Resultados">
+    <section class="section section--tight" aria-label="Resultados" data-i18n="case.results" data-i18n-attr="aria-label">
       <div class="container metrics" data-reveal>
-        <div class="metric"><strong class="metric-value">1 de 2</strong><span class="metric-label">En móvil, solo la mitad de los visitantes llega a la mitad de la PDP. Por eso, lo que define la compra va arriba.</span></div>
-        <div class="metric"><strong class="metric-value">3 preguntas</strong><span class="metric-label">Qué es, cuánto pagas y cómo te llega, resueltas a primera vista.</span></div>
-        <div class="metric"><strong class="metric-value">Desktop + móvil</strong><span class="metric-label">Una misma estructura en ROMBO, con el botón de compra fijo en móvil.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t27">1 de 2</strong><span class="metric-label" data-i18n="case.t28">En móvil, solo la mitad de los visitantes llega a la mitad de la PDP. Por eso, lo que define la compra va arriba.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t29">3 preguntas</strong><span class="metric-label" data-i18n="case.t30">Qué es, cuánto pagas y cómo te llega, resueltas a primera vista.</span></div>
+        <div class="metric"><strong class="metric-value" data-i18n="case.t31">Desktop + móvil</strong><span class="metric-label" data-i18n="case.t32">Una misma estructura en ROMBO, con el botón de compra fijo en móvil.</span></div>
       </div>
     </section>
 
     <section class="case-section" aria-labelledby="learning-title">
       <div class="container case-grid">
-        <h2 class="case-heading" id="learning-title" data-reveal>04. Impacto</h2>
+        <h2 class="case-heading" id="learning-title" data-reveal data-i18n="case.impact">04. Impacto</h2>
         <div class="case-copy" data-reveal>
-          <p>La nueva PDP ya está en producción, y los datos de Clarity de los últimos 30 días confirman la idea detrás del rediseño: en móvil, solo la mitad de los visitantes llega a la mitad de la página y apenas el 13% llega al final. Para la mayoría, lo que no se resuelve arriba no existe. Los datos también muestran que la gente quiere la información a la vista: el "Ver más" de la descripción está entre los elementos más tocados. Las cifras de negocio las omito a propósito; los porcentajes que comparto son de comportamiento de navegación.</p>
-          <h3>Qué aprendimos</h3>
-          <p>Subir información a la primera vista tiene un costo: cada bloque nuevo compite por atención con el precio y el botón de compra, y encontrar ese equilibrio es un trabajo que no termina con el lanzamiento. Los mismos datos marcan lo que sigue: las sesiones que pasan por una PDP tienen más del doble de clics fallidos que el promedio del sitio, y la estabilidad de la página mientras carga todavía puede mejorar. Haberla construido con ROMBO es una ventaja para esos ajustes: cada cambio se hace en un componente y llega a todas las fichas a la vez.</p>
+          <p data-i18n="case.t33">La nueva PDP ya está en producción, y los datos de Clarity de los últimos 30 días confirman la idea detrás del rediseño: en móvil, solo la mitad de los visitantes llega a la mitad de la página y apenas el 13% llega al final. Para la mayoría, lo que no se resuelve arriba no existe. Los datos también muestran que la gente quiere la información a la vista: el "Ver más" de la descripción está entre los elementos más tocados. Las cifras de negocio las omito a propósito; los porcentajes que comparto son de comportamiento de navegación.</p>
+          <h3 data-i18n="case.learned">Qué aprendimos</h3>
+          <p data-i18n="case.t34">Subir información a la primera vista tiene un costo: cada bloque nuevo compite por atención con el precio y el botón de compra, y encontrar ese equilibrio es un trabajo que no termina con el lanzamiento. Los mismos datos marcan lo que sigue: las sesiones que pasan por una PDP tienen más del doble de clics fallidos que el promedio del sitio, y la estabilidad de la página mientras carga todavía puede mejorar. Haberla construido con ROMBO es una ventaja para esos ajustes: cada cambio se hace en un componente y llega a todas las fichas a la vez.</p>
         </div>
       </div>
     </section>
 
-    <a class="next-project" href="getbeautyfull.html" data-cursor-label="Siguiente">
-      <div class="container"><span class="next-project-label">Siguiente proyecto</span><h2 class="next-project-title"><span>Getbeautyfull App</span><span aria-hidden="true">→</span></h2></div>
+    <a class="next-project" href="getbeautyfull.html" data-cursor-label="Siguiente" data-i18n="case.nextShort" data-i18n-attr="data-cursor-label">
+      <div class="container"><span class="next-project-label" data-i18n="case.next">Siguiente proyecto</span><h2 class="next-project-title"><span>Getbeautyfull App</span><span aria-hidden="true">→</span></h2></div>
     </a>
   </main>
 
-  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects">Volver a proyectos</a></div></footer>
+  <footer class="site-footer"><div class="container footer-row"><span>© <span data-current-year></span> Elmer Osorio · <a href="../privacidad.html" data-i18n="footer.privacy">Privacidad</a></span><a href="../index.html#projects" data-i18n="case.back">Volver a proyectos</a></div></footer>
 </body>
 </html>

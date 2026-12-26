@@ -1,3 +1,5 @@
+import { translate } from './i18n.js';
+
 const STORAGE_KEY = 'portfolio-theme';
 
 function getStoredTheme() {
@@ -37,7 +39,7 @@ function applyTheme(theme, toggle) {
   if (!toggle) return;
   const isDark = theme === 'dark';
   toggle.setAttribute('aria-pressed', String(isDark));
-  toggle.setAttribute('aria-label', isDark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+  toggle.setAttribute('aria-label', translate(isDark ? 'theme.toLight' : 'theme.toDark'));
 }
 
 /**
@@ -47,7 +49,7 @@ function applyTheme(theme, toggle) {
  * the initial theme on its own.
  */
 export function initTheme() {
-  const toggle = document.querySelector('[data-theme-toggle]'); // case pages follow the theme without a toggle
+  const toggle = document.querySelector('[data-theme-toggle]');
   const current = document.documentElement.dataset.theme || (systemPrefersDark() ? 'dark' : 'light');
   applyTheme(current, toggle);
 
@@ -56,6 +58,8 @@ export function initTheme() {
     setStoredTheme(next);
     applyTheme(next, toggle);
   });
+
+  document.addEventListener('i18n:change', () => applyTheme(document.documentElement.dataset.theme, toggle));
 
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (event) => {
     if (getStoredTheme()) return; // user made an explicit choice; system changes no longer apply
